@@ -1,0 +1,34 @@
+# Local environments and machine-specific files
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.part
+*.tmp
+*.aux.xml
+*.gpkg-wal
+*.gpkg-shm
+
+# Recovered or generated inputs withheld from the public release
+/inputs/UBOS_2024_subregions.gpkg
+/inputs/Zhang_*.tif
+/sources/UBOS_2024_subregions_response.json
+/downloaded_original_Zhang/
+/raw_woodman/
+/audit/raw_global_f/
+/analysis/
+
+# Locally generated output directories and artwork
+/Submission/
+/revised_figures/
+/editable_figures/
+/vector_charts/
+/regional_profiles/*.png
+/regional_profiles/*.tif
+/regional_profiles/*.tiff
+/regional_profiles/*.svg

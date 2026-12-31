@@ -1,0 +1,28 @@
+{
+  "file": "ssp1_26_2030.tif",
+  "published_file_id": 41355609,
+  "original_bytes": 94958644,
+  "original_md5": "83c65af1257433ee7a1110e4269f7bf3",
+  "original_sha256": "f87fa12306df7294125409451313b9a2a0e30384b5ccfa250a848c7c5d903f78",
+  "regional_sha256": "2cb9707e730f97251fe42e8c0997dc30dc91249d17fe81c54be85de1f3d7e59c",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

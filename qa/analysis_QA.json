@@ -1,0 +1,226 @@
+{
+  "fixed_terrestrial_area_ha": {
+    "Buganda": 3946761.5780705507,
+    "Kampala": 17633.703078893588,
+    "Busoga": 920118.6807477697,
+    "Bugisu": 247674.4036662952,
+    "Bukedi": 448113.5424821855,
+    "Teso": 1170478.692593436,
+    "Sebei": 172759.02953201134,
+    "Acholi": 2846642.9415546264,
+    "Lango": 1257434.3218447932,
+    "Madi": 434476.8814062159,
+    "West Nile": 1081830.9898834107,
+    "Karamoja": 2772459.9042967707,
+    "Ankole": 1587957.8521748858,
+    "Kigezi": 506407.6178070326,
+    "Bunyoro": 1655062.895590483,
+    "Tooro": 822924.4319149114,
+    "Rwenzori": 505718.78161961323,
+    "Uganda": 20394456.248263884
+  },
+  "native_grid": {
+    "geotransform": [
+      29.399999202451795,
+      0.009999999728725104,
+      0.0,
+      4.400000134284809,
+      0.0,
+      -0.010000000305192736
+    ],
+    "shape": [
+      600,
+      580
+    ],
+    "bounds": [
+      29.399999202451795,
+      -1.6000000488308324,
+      35.19999904511236,
+      4.400000134284809
+    ],
+    "geodesic_cell_area_ha_min_max": [
+      122.73841623959541,
+      123.09072091680193
+    ]
+  },
+  "membership_subcells": 10,
+  "area_sensitivity_subcells": 20,
+  "alt_terrestrial_max_pct_difference": 0.029666461207701188,
+  "native_region_polygon_area_comparison": [
+    {
+      "code": "11",
+      "subregion": "Buganda",
+      "region": "Central",
+      "polygon_km2": 62476.09323563882,
+      "weighted_full_km2": 62478.75793434603,
+      "fixed_2020_terrestrial_km2": 39467.615780705506,
+      "20_subcell_terrestrial_km2": 39467.440424031585
+    },
+    {
+      "code": "12",
+      "subregion": "Kampala",
+      "region": "Central",
+      "polygon_km2": 178.34413361133218,
+      "weighted_full_km2": 178.36800354385144,
+      "fixed_2020_terrestrial_km2": 176.3370307889359,
+      "20_subcell_terrestrial_km2": 176.28471783210207
+    },
+    {
+      "code": "21",
+      "subregion": "Busoga",
+      "region": "Eastern",
+      "polygon_km2": 16519.66294683897,
+      "weighted_full_km2": 16519.059984521635,
+      "fixed_2020_terrestrial_km2": 9201.186807477696,
+      "20_subcell_terrestrial_km2": 9201.23912102177
+    },
+    {
+      "code": "22",
+      "subregion": "Bugisu",
+      "region": "Eastern",
+      "polygon_km2": 2476.8109395468077,
+      "weighted_full_km2": 2476.744036662946,
+      "fixed_2020_terrestrial_km2": 2476.744036662952,
+      "20_subcell_terrestrial_km2": 2476.7932819691846
+    },
+    {
+      "code": "23",
+      "subregion": "Bukedi",
+      "region": "Eastern",
+      "polygon_km2": 4599.745274321416,
+      "weighted_full_km2": 4599.699889543354,
+      "fixed_2020_terrestrial_km2": 4481.135424821855,
+      "20_subcell_terrestrial_km2": 4481.126206461487
+    },
+    {
+      "code": "24",
+      "subregion": "Teso",
+      "region": "Eastern",
+      "polygon_km2": 12814.754701844538,
+      "weighted_full_km2": 12814.89755521843,
+      "fixed_2020_terrestrial_km2": 11704.78692593436,
+      "20_subcell_terrestrial_km2": 11704.743923992553
+    },
+    {
+      "code": "25",
+      "subregion": "Sebei",
+      "region": "Eastern",
+      "polygon_km2": 1727.4331245464557,
+      "weighted_full_km2": 1727.5902953201114,
+      "fixed_2020_terrestrial_km2": 1727.5902953201135,
+      "20_subcell_terrestrial_km2": 1727.4826267477472
+    },
+    {
+      "code": "31",
+      "subregion": "Acholi",
+      "region": "Northern",
+      "polygon_km2": 28552.761722046078,
+      "weighted_full_km2": 28552.899056834034,
+      "fixed_2020_terrestrial_km2": 28466.429415546263,
+      "20_subcell_terrestrial_km2": 28466.432330661857
+    },
+    {
+      "code": "32",
+      "subregion": "Lango",
+      "region": "Northern",
+      "polygon_km2": 13857.98851627003,
+      "weighted_full_km2": 13857.864063223551,
+      "fixed_2020_terrestrial_km2": 12574.343218447932,
+      "20_subcell_terrestrial_km2": 12574.31852763276
+    },
+    {
+      "code": "33",
+      "subregion": "Madi",
+      "region": "Northern",
+      "polygon_km2": 4451.0881906734385,
+      "weighted_full_km2": 4451.686594422255,
+      "fixed_2020_terrestrial_km2": 4344.7688140621585,
+      "20_subcell_terrestrial_km2": 4344.108261569181
+    },
+    {
+      "code": "34",
+      "subregion": "West Nile",
+      "region": "Northern",
+      "polygon_km2": 10944.84360899656,
+      "weighted_full_km2": 10944.32776738071,
+      "fixed_2020_terrestrial_km2": 10818.309898834108,
+      "20_subcell_terrestrial_km2": 10818.737093874719
+    },
+    {
+      "code": "35",
+      "subregion": "Karamoja",
+      "region": "Northern",
+      "polygon_km2": 27724.995306034234,
+      "weighted_full_km2": 27724.599042968126,
+      "fixed_2020_terrestrial_km2": 27724.599042967708,
+      "20_subcell_terrestrial_km2": 27725.04463388956
+    },
+    {
+      "code": "41",
+      "subregion": "Ankole",
+      "region": "Western",
+      "polygon_km2": 16355.222987677993,
+      "weighted_full_km2": 16353.982988891508,
+      "fixed_2020_terrestrial_km2": 15879.578521748857,
+      "20_subcell_terrestrial_km2": 15881.28920473697
+    },
+    {
+      "code": "42",
+      "subregion": "Kigezi",
+      "region": "Western",
+      "polygon_km2": 5307.480956786988,
+      "weighted_full_km2": 5307.164198915276,
+      "fixed_2020_terrestrial_km2": 5064.076178070326,
+      "20_subcell_terrestrial_km2": 5064.350013878316
+    },
+    {
+      "code": "43",
+      "subregion": "Bunyoro",
+      "region": "Western",
+      "polygon_km2": 19594.963315454974,
+      "weighted_full_km2": 19594.96749384448,
+      "fixed_2020_terrestrial_km2": 16550.62895590483,
+      "20_subcell_terrestrial_km2": 16550.699573022062
+    },
+    {
+      "code": "44",
+      "subregion": "Tooro",
+      "region": "Western",
+      "polygon_km2": 8294.507578770457,
+      "weighted_full_km2": 8294.125427420031,
+      "fixed_2020_terrestrial_km2": 8229.244319149113,
+      "20_subcell_terrestrial_km2": 8229.588948871638
+    },
+    {
+      "code": "45",
+      "subregion": "Rwenzori",
+      "region": "Western",
+      "polygon_km2": 5659.5921179703155,
+      "weighted_full_km2": 5659.729194946866,
+      "fixed_2020_terrestrial_km2": 5057.187816196132,
+      "20_subcell_terrestrial_km2": 5056.975516038829
+    },
+    {
+      "code": "UGA",
+      "subregion": "Uganda",
+      "region": "National",
+      "polygon_km2": 241536.28865702942,
+      "weighted_full_km2": 241536.46352800124,
+      "fixed_2020_terrestrial_km2": 203944.56248263884,
+      "20_subcell_terrestrial_km2": 203946.65440623235
+    }
+  ],
+  "annual_transition_margin_max_error_ha": 4.377216100692749e-08,
+  "historic_2010_2020_all_scenarios_identical": true,
+  "urban_extent_static_in_Woodman_all_futures": true,
+  "all_fixed_reference_cells_terrestrial_all_years": true,
+  "annual_off_diagonal_rows": 3125,
+  "annual_class_rows": 51786,
+  "period_flow_rows": 19656,
+  "period_metrics_rows": 468,
+  "all_event_unique_bounds_pass": true,
+  "wetland_reference_types": [
+    "dominant full source-cell footprint classes 8\u201332",
+    "aquatic-majority dominant source-cell footprint classes 8\u201332"
+  ]
+}

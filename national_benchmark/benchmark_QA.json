@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.ubos.org/wp-content/uploads/publications/11_2019UG_Physical_National_Land_accounts_Tech_Report_V9.pdf",
+  "official_report_sha256": null,
+  "national_and_four_region_pairs": 10,
+  "regional_directions_agree": 8,
+  "regional_direction_pairs": 8,
+  "official_net_bilateral_ha": 172855.0,
+  "model_net_bilateral_ha": 104408.66326119436,
+  "model_gross_forest_to_crop_endpoint_ha": 113116.7844793792,
+  "model_gross_crop_to_forest_endpoint_ha": 8708.121218184833,
+  "official_class_coverage": "plantation and tropical high forest and woodland; mixed small-scale and commercial farmland; classes not identical to model",
+  "geometry_note": "Official 2019 account uses historical geography; comparison uses broad regional labels and does not assert pixel or boundary equivalence. Source report stock opening 1 January 2010 and closing 31 December 2014 are described as nominal 2010\u20132015.",
+  "field_validation": "Official source maps incorporate field ground-truthing, but our comparison of aggregated results is not independent local predictive validation."
+}

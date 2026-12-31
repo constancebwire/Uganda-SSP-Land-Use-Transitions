@@ -1,0 +1,154 @@
+article_location,quantity,source,filter_or_order,units,values_default_SSP1_to_SSP5
+2.1 / Fig. 1,Land and overlap,qa/boundary_QA.json + annual_class_area,partition / removed / terrestrial,km²,241536.28865702942 | 2.346649221755797 | 203944.5624826443
+3.1 / Fig. 2 / S5,2010,annual_class_area,"11,22,33,441,442,55,66",ha,46423.05020732849 | 7507146.733198629 | 6408834.335971855 | 2367611.027674439 | 947605.224155496 | 3110044.1661494444 | 6791.710907235974
+3.1 / Fig. 2 / S5,2020,annual_class_area,"11,22,33,441,442,55,66",ha,50120.58548938293 | 7633013.806150678 | 6408280.544105632 | 2078060.4786411128 | 746162.4256565786 | 3471834.60396534 | 6983.804255707362
+Abstract / 3.1–3.2 / T2 / S6,crop_end_ha,concealed_forest_conversion,2050,ha,7635441.133097337 | 7568950.179276683 | 7619611.094347492 | 7625219.696132713 | 7571264.702845361
+Abstract / 3.1–3.2 / T2 / S6,forest_end_ha,concealed_forest_conversion,2050,ha,4213715.224019365 | 4478770.109195008 | 4863236.605254469 | 5043561.735988638 | 4784157.721893514
+Abstract / 3.1–3.2 / T2 / S6,forest_net_ha,concealed_forest_conversion,2050,ha,1389492.319721674 | 1654547.2048973166 | 2039013.700956778 | 2219338.831690947 | 1959934.8175958225
+Abstract / 3.1–3.2 / T2 / S6,crop_net_ha,concealed_forest_conversion,2050,ha,2427.3269466588745 | -64063.6268739946 | -13402.71180318555 | -7794.110017965722 | -61749.103305315744
+Abstract / 3.1–3.2 / T2 / S6,forest_to_crop_event_ha,concealed_forest_conversion,2050,ha,1846.3243040742063 | 5214.052669551144 | 0.0 | 0.0 | 2092.536665091603
+Abstract / 3.1–3.2 / T2 / S6,unique_forest_to_crop_area_ha,concealed_forest_conversion,2050,ha,1846.3243040742068 | 5214.052669551144 | 0.0 | 0.0 | 2092.5366650916026
+Abstract / 3.1–3.2 / T2 / S6,endpoint_forest_to_crop_ha,concealed_forest_conversion,2050,ha,1846.3243040742068 | 5214.052669551144 | 0.0 | 0.0 | 2092.5366650916026
+Abstract / 3.1–3.2 / T2 / S6,crop_end_ha,concealed_forest_conversion,2100,ha,7633051.107824433 | 6610604.466904073 | 6213043.388384919 | 7412933.055295549 | 7273285.744649393
+Abstract / 3.1–3.2 / T2 / S6,forest_end_ha,concealed_forest_conversion,2100,ha,4684457.716156153 | 4284065.516095605 | 4446225.745144358 | 5240442.821065906 | 5247982.051296834
+Abstract / 3.1–3.2 / T2 / S6,forest_net_ha,concealed_forest_conversion,2100,ha,1860234.8118584617 | 1459842.6117979134 | 1622002.8408466666 | 2416219.916768215 | 2423759.1469991426
+Abstract / 3.1–3.2 / T2 / S6,crop_net_ha,concealed_forest_conversion,2100,ha,37.301673755826414 | -1022409.3392466274 | -1419970.4177657606 | -220080.75085512944 | -359728.06150128384
+Abstract / 3.1–3.2 / T2 / S6,forest_to_crop_event_ha,concealed_forest_conversion,2100,ha,1846.3243040742063 | 11590.076544642618 | 6793.2237557381 | 0.0 | 2176.030367194669
+Abstract / 3.1–3.2 / T2 / S6,unique_forest_to_crop_area_ha,concealed_forest_conversion,2100,ha,1846.3243040742068 | 11590.076544642616 | 6793.223755738099 | 0.0 | 2176.030367194669
+Abstract / 3.1–3.2 / T2 / S6,endpoint_forest_to_crop_ha,concealed_forest_conversion,2100,ha,1846.3243040742068 | 11279.893830433 | 6670.17381237119 | 0.0 | 2176.030367194669
+Abstract / 3.1–3.5 / 4.3 / S7,managed_net,regional_checks,2020–50,ha,1529777.7751432147 | 1849721.5400403447 | 2259558.6414786223 | 2404661.5789102493 | 2173460.446141951
+Abstract / 3.1–3.5 / 4.3 / S7,unmanaged_net,regional_checks,2020–50,ha,-140285.45542130526 | -195174.33514275297 | -220544.9405215102 | -185322.747218939 | -213525.6285457964
+Abstract / 3.1–3.5 / 4.3 / S7,F_ha,regional_checks,2020–50,ha,1846.3243040745112 | 5214.05266955202 | 0.0 | 0.0 | 2092.5366650919486
+Abstract / 3.1–3.5 / 4.3 / S7,F_cells,regional_checks,2020–50,count or year,15 | 43 | 0 | 0 | 17
+Abstract / 3.1–3.5 / 4.3 / S7,F_years,regional_checks,2020–50,count or year,2 | 7 | 0 | 0 | 3
+Abstract / 3.1–3.5 / 4.3 / S7,first_F_year,regional_checks,2020–50,count or year,2028.0 | 2024.0 | undefined | undefined | 2022.0
+Abstract / 3.1–3.5 / 4.3 / S7,H_ha,regional_checks,2020–50,ha,0.0 | 5214.05266955202 | 0.0 | 0.0 | 2092.5366650919486
+3.1 / 4.2,55 to 441,cumulative_transition_matrices,,ha,1044074.096176252 | 1458706.0052675954 | 1483724.3489615456 | 1387420.986998551 | 1529469.257039464
+3.1 / 4.2,33 to 441,cumulative_transition_matrices,,ha,346649.24553310405 | 157055.807287496 | 510198.2174684442 | 781200.1902672795 | 386799.7467675595
+3.1 / 4.2,442 to 441,cumulative_transition_matrices,,ha,138439.13111720717 | 188574.74194247 | 203102.5413082573 | 173506.86790402106 | 193919.363772779
+Abstract / 3.2 / T3 / Fig. 4 / 4.1,crop_gross_gain_event_ha,concealed_forest_conversion,,ha,2550.3981231073403 | 8259.09221863046 | 53770.59453109797 | 54862.52594596285 | 5589.230521956471
+Abstract / 3.2 / T3 / Fig. 4 / 4.1,crop_gross_loss_event_ha,concealed_forest_conversion,,ha,123.07117644846588 | 72322.71909262506 | 67173.30633428352 | 62656.63596392857 | 67338.33382727222
+Abstract / 3.2 / T3 / Fig. 4 / 4.1,crop_net_ha,concealed_forest_conversion,,ha,2427.3269466588745 | -64063.6268739946 | -13402.71180318555 | -7794.110017965722 | -61749.103305315744
+Abstract / 3.2 / T3 / Fig. 4 / 4.1,crop_gross_turnover_event_ha,concealed_forest_conversion,,ha,2673.469299555806 | 80581.81131125553 | 120943.9008653815 | 117519.16190989142 | 72927.56434922869
+Abstract / 3.2 / T3 / Fig. 4 / 4.1,crop_offsetting_event_ha,concealed_forest_conversion,,ha,246.1423528969317 | 16518.184437260927 | 107541.18906219596 | 109725.0518919257 | 11178.461043912946
+Abstract / 3.2 / T3 / Fig. 4 / 4.1,managed_forest_to_crop_event_ha,concealed_forest_conversion,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+Abstract / 3.2 / T3 / Fig. 4 / 4.1,unmanaged_forest_to_crop_event_ha,concealed_forest_conversion,,ha,1846.3243040742063 | 5214.052669551144 | 0.0 | 0.0 | 2092.536665091603
+3.2,Turnover to absolute net,concealed_forest_conversion,,ratio,1.1014046967326496 | 1.2578402947705443 | 9.02383805914827 | 15.077944966007056 | 1.1810303380219391
+Abstract / 3.2,Change from 2020 crop stock,concealed_forest_conversion,,%,0.03180037411569905 | -0.8392966199323807 | -0.17558872738295916 | -0.1021105190676484 | -0.808974081188722
+3.2 / 3.4,forest_to_crop_event_ha,concealed_forest_conversion,2010–20,ha,147230.10200820037
+3.2 / 3.4,managed_forest_to_crop_event_ha,concealed_forest_conversion,2010–20,ha,142062.68825546736
+3.2 / 3.4,unique_forest_to_crop_area_ha,concealed_forest_conversion,2010–20,ha,147230.1020082002
+3.2 / 3.4,endpoint_forest_to_crop_ha,concealed_forest_conversion,2010–20,ha,147118.10280496464
+3.3 / S1,"No turnover, any path",concealed_forest_conversion,,name,Acholi | Buganda | Bugisu | Bunyoro | Busoga | Kampala | Lango | Teso | Tooro
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Sebei crop_pp,regional_checks,,pp,0.0 | -32.50875472214026 | -32.50875472214026 | -32.50875472214026 | -32.50875472214026
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Sebei crop_net_ha,regional_checks,,ha,0.0 | -56161.80917092084 | -56161.80917092084 | -56161.80917092084 | -56161.80917092084
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Sebei unmanaged_net,regional_checks,,ha,0.0 | -123.05964938382203 | 0.0 | -123.05964938382203 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Sebei forest_net,regional_checks,,ha,1599.6259712055034 | 79810.20325069723 | 80805.69204252335 | 81407.37607535161 | 80201.52679249796
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Sebei F_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Sebei H_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Madi crop_pp,regional_checks,,pp,0.0 | 0.0 | 11.454195179575375 | 11.916778172934418 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Madi crop_net_ha,regional_checks,,ha,0.0 | 0.0 | 49765.83000640806 | 51775.64616987027 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Madi unmanaged_net,regional_checks,,ha,0.0 | -4338.707219537342 | -4555.092268179742 | -4228.141215262625 | -4263.786044002398
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Madi forest_net,regional_checks,,ha,2443.6405890436 | 51283.401819486906 | 50180.65917446138 | 50651.37631252657 | 100576.95298139437
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Madi F_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Madi H_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Karamoja crop_pp,regional_checks,,pp,0.0 | -0.2031889495335257 | -0.1822442081293183 | -0.1874801503936647 | -0.1332098351661631
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Karamoja crop_net_ha,regional_checks,,ha,0.0 | -5633.332155779819 | -5052.647598289419 | -5197.811998180579 | -3693.1892685623607
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Karamoja unmanaged_net,regional_checks,,ha,-122.97162744059096 | 23969.787581599867 | -2549.240881712487 | -122.9601794010232 | -2005.1874207792823
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Karamoja forest_net,regional_checks,,ha,311830.78285825 | 91627.08892034134 | 118488.45680133069 | 284766.716011958 | 80917.25004837863
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Karamoja F_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Karamoja H_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kigezi crop_pp,regional_checks,,pp,0.059552704524225 | -0.1574528557198961 | -0.1732748857451967 | 0.0 | -0.1445912861283461
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kigezi crop_net_ha,regional_checks,,ha,301.57943232083926 | -797.3532558204024 | -877.477221160254 | 0.0 | -732.2212876392296
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kigezi unmanaged_net,regional_checks,,ha,-7025.355872272121 | -10850.87932918538 | -8701.827091706422 | -9594.223545598465 | -6265.983656151599
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kigezi forest_net,regional_checks,,ha,6084.557089225986 | -1589.292515874462 | 6391.066942950507 | 10303.654916537796 | 6301.73592321176
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kigezi F_ha,regional_checks,,ha,390.1863594564956 | 635.1309522548083 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kigezi H_ha,regional_checks,,ha,88.60692713565629 | 635.1309522548083 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Rwenzori crop_pp,regional_checks,,pp,0.0365096244734645 | 0.594132294558155 | 0.0 | 0.0 | 0.4276470999184142
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Rwenzori crop_net_ha,regional_checks,,ha,184.6360280611334 | 3004.6386012486764 | 0.0 | 0.0 | 2162.691703339391
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Rwenzori unmanaged_net,regional_checks,,ha,-123.090720916829 | -2629.193812703561 | -2103.5763094336435 | -1808.1751568940308 | -2215.608217388028
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Rwenzori forest_net,regional_checks,,ha,-123.090720916829 | -2506.1222604075083 | 30782.7386170525 | 1666.6436732939255 | 2486.4326023601025
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Rwenzori F_ha,regional_checks,,ha,123.09072091682222 | 2383.031616122888 | 0.0 | 0.0 | 2092.5366650919486
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Rwenzori H_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kampala crop_pp,regional_checks,,pp,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kampala crop_net_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kampala unmanaged_net,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kampala forest_net,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kampala F_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Kampala H_ha,regional_checks,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Ankole crop_pp,regional_checks,,pp,0.1222394841033281 | -0.2973464306410261 | -0.2834261488910825 | -0.0542517319372385 | -0.2480077313919668
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Ankole crop_net_ha,regional_checks,,ha,1941.1114862773104 | -4721.735993526992 | -4500.687786433846 | -861.4946372384438 | -3938.2582446404263
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Ankole unmanaged_net,regional_checks,,ha,-2328.78040321506 | -4040.9467954740976 | -5903.254075380508 | -5279.207241763332 | -1477.0001524926192
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Ankole forest_net,regional_checks,,ha,76268.4631046816 | 88321.89913838185 | 89409.01409620422 | 392202.85889090935 | 245413.48581954453
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Ankole F_ha,regional_checks,,ha,1333.0472237011936 | 2195.890101174324 | 0.0 | 0.0 | 0.0
+"Abstract / 3.3 / 4 / Figs. 5, S2 / letter",Ankole H_ha,regional_checks,,ha,0.0 | 2195.890101174324 | 0.0 | 0.0 | 0.0
+3.3 / S6,Sebei contraction from crop baseline,concealed_forest_conversion,,%,-0.0 | 60.45306534590436 | 60.45306534590436 | 60.45306534590436 | 60.45306534590438
+3.3,Local H sum,regional_checks,,ha,88.60692713565629 | 2831.0210534291327 | 0.0 | 0.0 | 0.0
+3.4 / S7 / 4.2,Reconstructed events,annual_diagnostics,ending 2011 to 2020,ha,50308.454184791866 | 43965.389947160766 | 6669.245131922686 | 6029.680775797606 | 6152.630327078398 | 7507.355235795282 | 6644.42970062508 | 6645.582430249899 | 6886.821846993854 | 6420.512427809291
+3.4 / S7,First two intervals,annual_diagnostics,,%,64.0316367686047
+3.4,Annual means,annual_diagnostics,"full history, omit first two, highest 2020–2050",ha/year,14723.010200822473 | 6619.532234534012 | 173.8017556517048
+3.4 / S7,First projected forest to crop,annual_diagnostics,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+3.4 / S7,First projected all transitions,annual_diagnostics,,ha,0.0 | 0.0 | 276149.1723017681 | 0.0 | 11318.381922009125
+3.4 / S6 / Fig. S7,Uganda peak,regional_checks,undefined if zero,%,100.0 | 86.93116746325018 | 91.99359790207559 | 98.62505443520092 | 90.12345007306476
+3.4 / S6 / Fig. S7,Uganda peak year,regional_checks,,year,2050.0 | 2023.0 | 2022.0 | 2024.0 | 2024.0
+3.4 / S6 / Fig. S7,Sebei peak,regional_checks,undefined if zero,%,undefined | 99.78088206866799 | 100.0 | 100.0 | 98.02799860584162
+3.4 / S6 / Fig. S7,Sebei peak year,regional_checks,,year,undefined | 2023.0 | 2022.0 | 2024.0 | 2024.0
+3.5 / S4,crop_net_ha,global_f_transition_sensitivity,,ha,2487.647129790857 | -63298.020732278 | -9949.885304661468 | -5544.245076305233 | -62175.857172382064
+3.5 / S4,combined_forest_net_ha,global_f_transition_sensitivity,,ha,1390712.334999884 | 1656104.2637944566 | 2041299.2199359736 | 2219782.893533224 | 1956370.5102107483
+3.5 / S4,unmanaged_forest_net_ha,global_f_transition_sensitivity,,ha,-140770.65868325857 | -195033.04723791775 | -220734.1671549056 | -184907.08785617 | -214843.9343013992
+3.5 / S4,forest_to_crop_event_ha,global_f_transition_sensitivity,,ha,1846.327566395116 | 5046.653730691209 | 0.0 | 0.0 | 2215.6292105789234
+3.5,SSP1 2100,global_f_transition_sensitivity,"country-f, global-f",ha,37.301673755049706 | -1204.4449123851955
+Abstract / 3.5 / Fig. 7 / S4 / highlights,intersection_unique_ha,global_f_footprint_overlap,,ha,246.1784495365636 | 2092.5307899739555 | 0.0 | 0.0 | 1477.0879029250748
+Abstract / 3.5 / Fig. 7 / S4 / highlights,union_unique_ha,global_f_footprint_overlap,,ha,3446.4734209327585 | 8168.1756102683985 | 0.0 | 0.0 | 2831.077972745452
+Abstract / 3.5 / Fig. 7 / S4 / highlights,jaccard,global_f_footprint_overlap,,fraction,0.0714290869157312 | 0.2561809258047032 | undefined | undefined | 0.5217404526278948
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Forest common_terrestrial_area_ha,paired_model_common_support,,ha,20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Forest initial_area_ha,paired_model_common_support,,ha,2805643.0515640746 | 2805643.0515640746 | 2805643.0515640746 | 2805643.0515640746 | 2805643.0515640746
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Forest net_change_ha,paired_model_common_support,,ha,1383461.7333711148 | 1648885.5865354198 | 2031752.4655113644 | 2209615.788598264 | 1952180.8395569285
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Forest pct_change_from_own_2020,paired_model_common_support,,%,49.30996951304515 | 58.77032666775654 | 72.4166413250151 | 78.75612642051738 | 69.58051340382153
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Cropland common_terrestrial_area_ha,paired_model_common_support,,ha,20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Cropland initial_area_ha,paired_model_common_support,,ha,7618001.194657588 | 7618001.194657588 | 7618001.194657588 | 7618001.194657588 | 7618001.194657588
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Cropland net_change_ha,paired_model_common_support,,ha,2304.2369920648634 | -64186.71703659464 | -13402.71180314757 | -7794.1100179273635 | -61749.10330532305
+3.5 / 4.3 / Fig. S4 / highlights,Woodman Cropland pct_change_from_own_2020,paired_model_common_support,,%,0.030247264777023 | -0.8425663818694069 | -0.1759347558588823 | -0.1023117458079854 | -0.810568306928423
+3.5,Woodman Kampala forest,paired_model_common_support,,ha,0.0 | 0.0 | 0.0 | 0.0 | 0.0
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Forest common_terrestrial_area_ha,paired_model_common_support,,ha,20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Forest initial_area_ha,paired_model_common_support,,ha,8152163.721335567 | 8152163.721335567 | 8152163.721335567 | 8152163.721335567 | 8152163.721335567
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Forest net_change_ha,paired_model_common_support,,ha,956908.7207187592 | 412124.3397440342 | 400916.48046427686 | 460522.0277404608 | 632448.1213625548
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Forest pct_change_from_own_2020,paired_model_common_support,,%,11.738094982248333 | 5.055398221032244 | 4.917914975321359 | 5.6490772693291005 | 7.758039987682449
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Cropland common_terrestrial_area_ha,paired_model_common_support,,ha,20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787 | 20305826.662714787
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Cropland initial_area_ha,paired_model_common_support,,ha,10983968.50722557 | 10983968.50722557 | 10983968.50722557 | 10983968.50722557 | 10983968.50722557
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Cropland net_change_ha,paired_model_common_support,,ha,-2318525.682427449 | -481084.7864409946 | -336210.55257590674 | -321924.96382275224 | -370672.1001247745
+3.5 / 4.3 / Fig. S4 / highlights,Zhang Cropland pct_change_from_own_2020,paired_model_common_support,,%,-21.10826957399101 | -4.379881334551563 | -3.0609205803415933 | -2.930862043267702 | -3.3746646294637115
+3.5,Zhang Kampala forest,paired_model_common_support,,ha,-2917.2043883817378 | -2917.2043883817378 | -2917.2043883817378 | -2917.2043883817378 | -2917.2043883817378
+3.5 / 3.7 / S3 / Fig. S1,projected_new_urban_footprint_ha,Zhang_urban_supplement,,ha,93173.5847625012 | 54814.10185993922 | 60352.39416729973 | 51954.729195111904 | 153952.58710087507
+3.5 / 3.7 / S3 / Fig. S1,cropland_to_urban_endpoint_ha,Zhang_urban_supplement,,ha,69016.47005723562 | 32011.07122310024 | 37549.14593615156 | 29151.47854459468 | 109978.76838816504
+3.5 / 3.7 / S3 / Fig. S1,urban_gain_wetland_footprint_overlap_ha,Zhang_urban_supplement,,ha,7574.176165849131 | 5829.106510869907 | 6117.200545320107 | 6054.538141426068 | 21282.815731177416
+3.5 / S3,Maximum absolute grid gap,Zhang_native_grid_urban_sensitivity,,%,3.549587346664611
+Abstract / 3.6 / 4.2 / S5,Uganda Combined forest,national_regional_benchmark,official then model for each measure,ha / %,-247661.0 | -243525.2305067596 | -11.26078343199248 | -7.34568160892486
+Abstract / 3.6 / 4.2 / S5,Uganda Cropland/farmland,national_regional_benchmark,official then model for each measure,ha / %,623619.0 | 124891.43330139668 | 6.294603924418604 | 1.6636338377281616
+Abstract / 3.6 / 4.2 / S5,Central Combined forest,national_regional_benchmark,official then model for each measure,ha / %,-41354.0 | -142058.62140302442 | -8.734312495511821 | -16.47776385394064
+Abstract / 3.6 / 4.2 / S5,Central Cropland/farmland,national_regional_benchmark,official then model for each measure,ha / %,44360.0 | 31257.95712728077 | 2.1568605523527333 | 2.953189954531192
+Abstract / 3.6 / 4.2 / S5,Eastern Combined forest,national_regional_benchmark,official then model for each measure,ha / %,-714.0 | -5447.850219454034 | -0.6554607962838861 | -1.4108137109224728
+Abstract / 3.6 / 4.2 / S5,Eastern Cropland/farmland,national_regional_benchmark,official then model for each measure,ha / %,-33111.0 | -2445.405121053569 | -1.462334647672348 | -0.1474317423816257
+Abstract / 3.6 / 4.2 / S5,Northern Combined forest,national_regional_benchmark,official then model for each measure,ha / %,-180835.0 | -33240.752535186766 | -24.85875317891264 | -8.993293369622625
+Abstract / 3.6 / 4.2 / S5,Northern Cropland/farmland,national_regional_benchmark,official then model for each measure,ha / %,588665.0 | 50140.19788408605 | 19.22303243650993 | 1.505222382082961
+Abstract / 3.6 / 4.2 / S5,Western Combined forest,national_regional_benchmark,official then model for each measure,ha / %,-24756.0 | -62778.00634909514 | -2.78321481772956 | -3.6986406938923446
+Abstract / 3.6 / 4.2 / S5,Western Cropland/farmland,national_regional_benchmark,official then model for each measure,ha / %,23705.0 | 45938.683411082486 | 0.939198347359567 | 3.148754517457132
+3.6 / S5,National bilateral,matched_endpoint_exchange,official then model,ha,172855.0 | 104408.66326119436
+3.7 / 4.4 / S2 / Fig. S3,dominant reference_footprint_ha,wetland_reference_overlap,,ha,2456902.804170423 | 2456902.804170423 | 2456902.804170423 | 2456902.804170423 | 2456902.804170423
+3.7 / 4.4 / S2 / Fig. S3,dominant unique_crop_gain_wetland_overlap_ha,wetland_reference_overlap,,ha,764.3808738379888 | 2130.6121960725445 | 1204.024551842956 | 1188.06165768364 | 633.8602285324733
+3.7 / 4.4 / S2 / Fig. S3,dominant pct_reference_footprint_overlapped,wetland_reference_overlap,,%,0.031111563409855 | 0.0867194336078731 | 0.0490057868711455 | 0.0483560707272174 | 0.0257991576816363
+3.7 / 4.4 / S2 / Fig. S3,dominant pct_unique_crop_gain_overlap,wetland_reference_overlap,,%,29.97104126263576 | 25.797171646375528 | 2.239187723964283 | 2.16552489554314 | 11.340742272884372
+3.7 / 4.4 / S2 / Fig. S3,majority reference_footprint_ha,wetland_reference_overlap,,ha,954310.650398938 | 954310.650398938 | 954310.650398938 | 954310.650398938 | 954310.650398938
+3.7 / 4.4 / S2 / Fig. S3,majority unique_crop_gain_wetland_overlap_ha,wetland_reference_overlap,,ha,397.57588234100746 | 892.3950361233506 | 137.60809479970138 | 137.60809479970138 | 108.31761979474553
+3.7 / 4.4 / S2 / Fig. S3,majority pct_reference_footprint_overlapped,wetland_reference_overlap,,%,0.0416610547283325 | 0.0935120063629485 | 0.0144196331396045 | 0.0144196331396045 | 0.0113503521887201
+3.7 / 4.4 / S2 / Fig. S3,majority pct_unique_crop_gain_overlap,wetland_reference_overlap,,%,15.58877724771108 | 10.80500147595312 | 0.2559170044514133 | 0.2508234763657058 | 1.9379701618896488
+3.7 / Fig. 8,Combined stove shares,UBOS Table 11.12 + cooking_stove_context,"national, Kampala, Karamoja",%,85.69 | 67.44 | 93.09
+3.7,"Wood, charcoal",UBOS Tables 11.11 & 11.14,"10,223,981 cooking households",%,64.49454473751467 | 28.198291839548606
+4.4,Hydropower in 2025,https://www.era.go.ug/energy-generated-to-the-national-grid/,grid generation,%,89
+2.1 / 4.5,"20×20, clipped",subregional_area_QA + boundary_sensitivity,maximum absolute relative differences,%,0.029666461207700223 | 0.0200059577399389
+4.5,F clipping sensitivity,exact_weight_metric_sensitivity,,ha,4.829129417962804
+3.1 / 4.1 / Fig. 3a,Busoga endpoints,endpoint_transition_matrices + subregional_area_QA,[55] to 441,percent of 2020 terrestrial area,18.002184988971916 | 18.084048449570272 | 18.100355527737122 | 17.950006963575856 | 17.966473601031883
+3.1 / 4.1 / Fig. 3b,Ankole endpoints,endpoint_transition_matrices + subregional_area_QA,[33] to 441,percent of 2020 terrestrial area,4.204809957838656 | 5.071837703125283 | 4.749393319082418 | 23.832640151219067 | 14.741589895979667
+3.1 / 4.1 / Fig. 3c,Sebei endpoints,endpoint_transition_matrices + subregional_area_QA,[22] to 441,percent of 2020 terrestrial area,0.0 | 32.50875472214025 | 32.50875472214025 | 32.50875472214025 | 32.50875472214025
+3.1 / 4.1 / Fig. 3d,Madi endpoints,endpoint_transition_matrices + subregional_area_QA,[55] to 22,percent of 2020 terrestrial area,0.0 | 0.0 | 11.454195179575253 | 11.916778172934313 | 0.0
+3.1 / 4.1 / Fig. S9a,Buganda endpoints,endpoint_transition_matrices + subregional_area_QA,"[11, 33, 55, 66] to 441",percent of 2020 terrestrial area,9.45172810539325 | 16.413548296021265 | 17.795241275602713 | 16.509184982161866 | 18.293781507034748

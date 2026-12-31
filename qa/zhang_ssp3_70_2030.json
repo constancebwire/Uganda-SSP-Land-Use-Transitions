@@ -1,0 +1,28 @@
+{
+  "file": "ssp3_70_2030.tif",
+  "published_file_id": 41355633,
+  "original_bytes": 95373474,
+  "original_md5": "53a063c682f73ea6b8b031d470faa1be",
+  "original_sha256": "b5cd4a876846c0c3f08514f969c64c00699e86c010bf7da8ed0cab208be9cbe5",
+  "regional_sha256": "d40002726a868f6ef1e1969acaf2890b024e474fea266f34bb405d1b42416371",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

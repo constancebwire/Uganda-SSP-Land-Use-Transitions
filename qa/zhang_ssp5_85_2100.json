@@ -1,0 +1,28 @@
+{
+  "file": "ssp5_85_2100.tif",
+  "published_file_id": 41355666,
+  "original_bytes": 95463318,
+  "original_md5": "bbe14e44864c87a9a3e2e6b8ae71f99f",
+  "original_sha256": "71dbc3b3bccf32490843854412923aad59920a998b7ed61a082b34d9ae144430",
+  "regional_sha256": "448dbef9407873ab5d7c940b330ce980c4184640d2ae4ab3300c7950113b31f2",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

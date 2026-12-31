@@ -1,0 +1,28 @@
+{
+  "file": "history_2020.tif",
+  "published_file_id": 41355606,
+  "original_bytes": 96290136,
+  "original_md5": "4202305dc31377841971c33643bf4c4f",
+  "original_sha256": "4e1172af450a6d7b42108049fc458a0f6c535c9f0ef69668b9fa330d9efd5a83",
+  "regional_sha256": "37494156fc918f6ac2ba7a43f009269a465a248db09db2b39fcbd44fdbcea41c",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

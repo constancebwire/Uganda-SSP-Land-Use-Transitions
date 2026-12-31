@@ -1,0 +1,28 @@
+{
+  "file": "ssp4_34_2100.tif",
+  "published_file_id": 41355654,
+  "original_bytes": 95106002,
+  "original_md5": "ac00eb11ca0b25e78d137cfdad714674",
+  "original_sha256": "f4ee0c44c4d9f897c8fec2c52e02dc01d6585f9d594b20fab6cf33ee7283f6af",
+  "regional_sha256": "e2fbfa507a8703a6e40c33c289d690ab23e2b73d3bd0159defe77d6f23f4a7e6",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

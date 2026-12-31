@@ -1,0 +1,7 @@
+# Preserve exact archived bytes across platforms for SHA256 verification.
+* -text
+*.tif binary
+*.tiff binary
+*.xlsx binary
+*.zip binary
+*.py diff=python

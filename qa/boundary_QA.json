@@ -1,0 +1,148 @@
+{
+  "source_url": "https://statistics.ubos.org/nphc/api/get_geospatial_data.php?level=subregion&indicator=population_total",
+  "source_17_subregions": 17,
+  "source_union_area_km2": 241536.28868924774,
+  "source_summed_area_km2": 241538.63530625118,
+  "analysis_partition_area_km2": 241536.28865702942,
+  "overlap_removed_km2": 2.346649221755797,
+  "partition_rule": "ascending UBOS RCode; overlapping slivers allocated once; original polygons preserved",
+  "per_subregion": [
+    {
+      "code": "11",
+      "subregion": "Buganda",
+      "region": "Central",
+      "source_area_km2": 62476.09323563882,
+      "analysis_area_km2": 62476.09323563882,
+      "overlap_removed_km2": 0.0
+    },
+    {
+      "code": "12",
+      "subregion": "Kampala",
+      "region": "Central",
+      "source_area_km2": 178.36403798199115,
+      "analysis_area_km2": 178.34413361133218,
+      "overlap_removed_km2": 0.019904370658963444
+    },
+    {
+      "code": "21",
+      "subregion": "Busoga",
+      "region": "Eastern",
+      "source_area_km2": 16519.769087115088,
+      "analysis_area_km2": 16519.66294683897,
+      "overlap_removed_km2": 0.10614027611882193
+    },
+    {
+      "code": "22",
+      "subregion": "Bugisu",
+      "region": "Eastern",
+      "source_area_km2": 2476.8109395468214,
+      "analysis_area_km2": 2476.8109395468077,
+      "overlap_removed_km2": 1.3642420526593924e-11
+    },
+    {
+      "code": "23",
+      "subregion": "Bukedi",
+      "region": "Eastern",
+      "source_area_km2": 4599.7551434363495,
+      "analysis_area_km2": 4599.745274321416,
+      "overlap_removed_km2": 0.009869114933280798
+    },
+    {
+      "code": "24",
+      "subregion": "Teso",
+      "region": "Eastern",
+      "source_area_km2": 12814.901681328414,
+      "analysis_area_km2": 12814.754701844538,
+      "overlap_removed_km2": 0.14697948387583892
+    },
+    {
+      "code": "25",
+      "subregion": "Sebei",
+      "region": "Eastern",
+      "source_area_km2": 1727.706596251699,
+      "analysis_area_km2": 1727.4331245464557,
+      "overlap_removed_km2": 0.27347170524330977
+    },
+    {
+      "code": "31",
+      "subregion": "Acholi",
+      "region": "Northern",
+      "source_area_km2": 28552.761722045998,
+      "analysis_area_km2": 28552.761722046078,
+      "overlap_removed_km2": -8.003553375601768e-11
+    },
+    {
+      "code": "32",
+      "subregion": "Lango",
+      "region": "Northern",
+      "source_area_km2": 13858.278336587924,
+      "analysis_area_km2": 13857.98851627003,
+      "overlap_removed_km2": 0.28982031789382745
+    },
+    {
+      "code": "33",
+      "subregion": "Madi",
+      "region": "Northern",
+      "source_area_km2": 4451.103478939112,
+      "analysis_area_km2": 4451.0881906734385,
+      "overlap_removed_km2": 0.015288265673916612
+    },
+    {
+      "code": "34",
+      "subregion": "West Nile",
+      "region": "Northern",
+      "source_area_km2": 10945.309107301979,
+      "analysis_area_km2": 10944.84360899656,
+      "overlap_removed_km2": 0.4654983054188051
+    },
+    {
+      "code": "35",
+      "subregion": "Karamoja",
+      "region": "Northern",
+      "source_area_km2": 27725.195565849957,
+      "analysis_area_km2": 27724.995306034234,
+      "overlap_removed_km2": 0.2002598157232569
+    },
+    {
+      "code": "41",
+      "subregion": "Ankole",
+      "region": "Western",
+      "source_area_km2": 16355.222987678038,
+      "analysis_area_km2": 16355.222987677993,
+      "overlap_removed_km2": 4.547473508864641e-11
+    },
+    {
+      "code": "42",
+      "subregion": "Kigezi",
+      "region": "Western",
+      "source_area_km2": 5307.647788080519,
+      "analysis_area_km2": 5307.480956786988,
+      "overlap_removed_km2": 0.16683129353077675
+    },
+    {
+      "code": "43",
+      "subregion": "Bunyoro",
+      "region": "Western",
+      "source_area_km2": 19595.154028799217,
+      "analysis_area_km2": 19594.963315454974,
+      "overlap_removed_km2": 0.19071334424370434
+    },
+    {
+      "code": "44",
+      "subregion": "Tooro",
+      "region": "Western",
+      "source_area_km2": 8294.871533746693,
+      "analysis_area_km2": 8294.507578770457,
+      "overlap_removed_km2": 0.36395497623561823
+    },
+    {
+      "code": "45",
+      "subregion": "Rwenzori",
+      "region": "Western",
+      "source_area_km2": 5659.690035922541,
+      "analysis_area_km2": 5659.5921179703155,
+      "overlap_removed_km2": 0.09791795222554356
+    }
+  ],
+  "source_sha256": "e8d99dd5311eafd8c7c8461173db439a6ab1288a330080ffba52c676ddf18a7d"
+}

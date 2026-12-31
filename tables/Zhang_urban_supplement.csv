@@ -1,0 +1,901 @@
+code,subregion,region,urban_model,scenario,forcing,start,end,baseline_type,projected_new_urban_footprint_ha,cropland_to_urban_endpoint_ha,wetland_reference,urban_gain_wetland_footprint_overlap_ha,pct_gain_overlaps_wetland_footprint
+11,Buganda,Central,Zhang,1,26,2020,2030,historical simulation endpoint contrast,27098.882335475508,12728.340252602058,dominant,3397.2710234138294,12.536572473199076
+12,Kampala,Central,Zhang,1,26,2020,2030,historical simulation endpoint contrast,4288.4126434888585,1057.3308488720365,dominant,1319.5168983779245,30.76935472572493
+21,Busoga,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,3323.261885676293,2092.420094211278,dominant,134.16273237723857,4.037079742511358
+22,Bugisu,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,dominant,141.52962885217065,16.428588407513917
+23,Bukedi,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1001.8367578838789,861.5187066888474,dominant,14.767492897508024,1.4740418317950854
+24,Teso,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1466.607485432788,1466.607485432788,dominant,34.44782358166528,2.348810020664794
+25,Sebei,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1475.1282852529168,1229.3073328175365,dominant,27.03665094206941,1.8328338770504875
+32,Lango,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1362.8245912700663,1239.8250028946886,dominant,49.20070765687871,3.6102010465651166
+33,Madi,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1351.9290570806977,983.2516539608598,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1846.253463891631,1600.0856004639027,dominant,216.62603978131972,11.73327736510803
+42,Kigezi,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1107.4713018389182,615.2501745644525,dominant,39.377175199147224,3.5555932811769275
+44,Tooro,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,492.3322602123812,369.2493666669518,dominant,112.00537773310583,22.74995704827248
+45,Rwenzori,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,dominant,57.85247866961725,3.8746962291090696
+UGA,Uganda,National,Zhang,1,26,2020,2030,historical simulation endpoint contrast,47415.45303333692,25104.548458598318,dominant,5657.011055402459,11.930732901413215
+11,Buganda,Central,Zhang,1,26,2020,2030,historical simulation endpoint contrast,27098.882335475508,12728.340252602058,majority,1430.3007828925815,5.278080347321763
+12,Kampala,Central,Zhang,1,26,2020,2030,historical simulation endpoint contrast,4288.4126434888585,1057.3308488720365,majority,637.6027069181443,14.868035329720966
+21,Busoga,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,3323.261885676293,2092.420094211278,majority,18.462990703299454,0.5555683343186836
+22,Bugisu,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1001.8367578838789,861.5187066888474,majority,0.0,0.0
+24,Teso,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1466.607485432788,1466.607485432788,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1475.1282852529168,1229.3073328175365,majority,0.0,0.0
+32,Lango,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1362.8245912700663,1239.8250028946886,majority,0.0,0.0
+33,Madi,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1351.9290570806977,983.2516539608598,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,1,26,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1846.253463891631,1600.0856004639027,majority,0.0,0.0
+42,Kigezi,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1107.4713018389182,615.2501745644525,majority,0.0,0.0
+44,Tooro,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,492.3322602123812,369.2493666669518,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,1,26,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,majority,20.925414345259767,1.4014892001283248
+UGA,Uganda,National,Zhang,1,26,2020,2030,historical simulation endpoint contrast,47415.45303333692,25104.548458598318,majority,2112.2143742471103,4.454696178400008
+11,Buganda,Central,Zhang,1,26,2020,2050,historical simulation endpoint contrast,40992.79008584322,25760.658803470356,dominant,3775.142889266878,9.209285050764612
+12,Kampala,Central,Zhang,1,26,2020,2050,historical simulation endpoint contrast,4299.490539064636,1068.408744447815,dominant,1319.5168983779245,30.690075635449315
+21,Busoga,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,8004.170193437575,6527.157582763619,dominant,337.25625966147754,4.213506853439795
+22,Bugisu,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,5071.676214127566,4579.402083114268,dominant,540.2730520970391,10.652751265785948
+23,Bukedi,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,9202.61514299927,8939.230710123175,dominant,63.994848126099555,0.6953985050084652
+24,Teso,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,7495.5727825079075,7372.5363506082795,dominant,54.13395217457557,0.7222123478129066
+25,Sebei,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,2581.384862443668,2335.5639100082876,dominant,167.13703582122827,6.4747042664148875
+32,Lango,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,2592.8040278436906,2469.804439468313,dominant,182.0368683018837,7.020849487543989
+33,Madi,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,4424.977692274713,4056.300289154875,dominant,84.80960714064717,1.9166109535130735
+35,Karamoja,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,3200.176236540186,2830.9243301009747,dominant,412.3292146956933,12.884578355018213
+42,Kigezi,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,1845.692808631061,1353.4716813565956,dominant,59.062493481540685,3.200017533001441
+44,Tooro,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,984.6640679363147,738.498043654272,dominant,247.39640649538094,25.124955256454207
+45,Rwenzori,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,2231.625188097403,861.6301529064223,dominant,217.86961428878038,9.762822872353736
+UGA,Uganda,National,Zhang,1,26,2020,2050,historical simulation endpoint contrast,93173.58476250121,69016.47005723562,dominant,7574.176165849131,8.129102454473177
+11,Buganda,Central,Zhang,1,26,2020,2050,historical simulation endpoint contrast,40992.79008584322,25760.658803470356,majority,1546.0040755651412,3.7714048551651302
+12,Kampala,Central,Zhang,1,26,2020,2050,historical simulation endpoint contrast,4299.490539064636,1068.408744447815,majority,637.6027069181443,14.829726943808003
+21,Busoga,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,8004.170193437575,6527.157582763619,majority,86.160911198004,1.0764502642465705
+22,Bugisu,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,5071.676214127566,4579.402083114268,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,9202.61514299927,8939.230710123175,majority,0.0,0.0
+24,Teso,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,7495.5727825079075,7372.5363506082795,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,2581.384862443668,2335.5639100082876,majority,0.0,0.0
+32,Lango,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,2592.8040278436906,2469.804439468313,majority,14.759455876722335,0.569246873972078
+33,Madi,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,4424.977692274713,4056.300289154875,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,1,26,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,3200.176236540186,2830.9243301009747,majority,0.0,0.0
+42,Kigezi,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,1845.692808631061,1353.4716813565956,majority,0.0,0.0
+44,Tooro,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,984.6640679363147,738.498043654272,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,1,26,2020,2050,historical simulation endpoint contrast,2231.625188097403,861.6301529064223,majority,67.69962898493249,3.0336469289742407
+UGA,Uganda,National,Zhang,1,26,2020,2050,historical simulation endpoint contrast,93173.58476250121,69016.47005723562,majority,2357.1492579307696,2.529847127744549
+11,Buganda,Central,Zhang,1,26,2020,2100,historical simulation endpoint contrast,57430.93794537675,36222.76191950589,dominant,5364.136253102533,9.340150875133586
+12,Kampala,Central,Zhang,1,26,2020,2100,historical simulation endpoint contrast,4662.603474059499,1068.408744447815,dominant,1659.2428821269175,35.586188946972506
+21,Busoga,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,9664.601215270428,7019.498801538292,dominant,530.5032471287668,5.489137475124705
+22,Bugisu,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,6179.299235907815,5687.02510489452,dominant,591.9623228834721,9.57976463485678
+23,Bukedi,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,15297.223400901741,14172.357229731835,dominant,987.0233107539241,6.4523036951643205
+24,Teso,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,9464.201423719693,8725.969346007229,dominant,54.13395217457557,0.5719864756777273
+25,Sebei,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,8824.33090375109,3564.582110679151,dominant,1413.2305075490506,16.015157669895487
+32,Lango,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,2715.7994934830435,2592.799905107666,dominant,182.0368683018837,6.702883211323504
+33,Madi,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,221.16798645694007,125.34003547931361,dominant,14.742753653452635,6.665862401529324
+34,West Nile,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,4916.682619651365,4548.005216531527,dominant,84.80960714064717,1.724935565327601
+35,Karamoja,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,3446.3395933451648,2954.007924272998,dominant,439.40760541353836,12.74997989931197
+42,Kigezi,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,2214.816724923833,1722.5955976493674,dominant,59.062493481540685,2.666698910880395
+44,Tooro,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,1476.9958574153661,1230.8298331333235,dominant,272.0129370364365,18.416635068458422
+45,Rwenzori,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,2496.2653363597033,984.7203155029587,dominant,359.4195999545442,14.398293110887195
+UGA,Uganda,National,Zhang,1,26,2020,2100,historical simulation endpoint contrast,129134.32719531807,90618.90208448187,dominant,12124.941366621266,9.389402206186483
+11,Buganda,Central,Zhang,1,26,2020,2100,historical simulation endpoint contrast,57430.93794537675,36222.76191950589,majority,1962.0141469836306,3.416301765521792
+12,Kampala,Central,Zhang,1,26,2020,2100,historical simulation endpoint contrast,4662.603474059499,1068.408744447815,majority,907.1678864118942,19.456252101619697
+21,Busoga,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,9664.601215270428,7019.498801538292,majority,238.78922059163887,2.470761237559839
+22,Bugisu,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,6179.299235907815,5687.02510489452,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,15297.223400901741,14172.357229731835,majority,237.53168351406924,1.5527764568050122
+24,Teso,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,9464.201423719693,8725.969346007229,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,8824.33090375109,3564.582110679151,majority,108.14267325498629,1.2255056438218617
+32,Lango,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,2715.7994934830435,2592.799905107666,majority,14.759455876722335,0.5434663314482456
+33,Madi,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,221.16798645694007,125.34003547931361,majority,0.0,0.0
+34,West Nile,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,4916.682619651365,4548.005216531527,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,1,26,2020,2100,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,3446.3395933451648,2954.007924272998,majority,0.0,0.0
+42,Kigezi,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,2214.816724923833,1722.5955976493674,majority,0.0,0.0
+44,Tooro,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,1476.9958574153661,1230.8298331333235,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,1,26,2020,2100,historical simulation endpoint contrast,2496.2653363597033,984.7203155029587,majority,67.69962898493249,2.7120365771556427
+UGA,Uganda,National,Zhang,1,26,2020,2100,historical simulation endpoint contrast,129134.32719531807,90618.90208448187,majority,3541.027175005699,2.7421269401511106
+11,Buganda,Central,Zhang,1,26,2030,2050,future endpoint contrast,14140.084864315219,13278.495664815811,dominant,377.87186585304767,2.6723451059807157
+12,Kampala,Central,Zhang,1,26,2030,2050,future endpoint contrast,11.077895575778491,11.077895575778491,dominant,0.0,0.0
+21,Busoga,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,5173.2467094182175,4927.0758902092775,dominant,217.86355858488196,4.211350643460475
+22,Bugisu,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,4210.192407110772,4210.192407110772,dominant,398.7434232448685,9.470907376380563
+23,Bukedi,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,8200.77838511539,7954.629109888899,dominant,49.227355228591534,0.6002766190821638
+24,Teso,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,6028.9652970751185,5905.9288651754905,dominant,19.68612859291029,0.32652582363445987
+25,Sebei,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,1,26,2030,2050,future endpoint contrast,1721.0138062288881,1598.1199383103906,dominant,140.10038487915887,8.14057297925744
+32,Lango,Northern,Zhang,1,26,2030,2050,future endpoint contrast,1229.9794365736248,1229.9794365736248,dominant,132.83616064500498,10.799868412032074
+33,Madi,Northern,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+34,West Nile,Northern,Zhang,1,26,2030,2050,future endpoint contrast,3073.0486351940153,3073.0486351940153,dominant,84.80960714064717,2.759787338520035
+35,Karamoja,Northern,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,1,26,2030,2050,future endpoint contrast,1353.9227726485549,1230.838729637073,dominant,195.70317491437353,14.454530115594213
+42,Kigezi,Western,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+43,Bunyoro,Western,Zhang,1,26,2030,2050,future endpoint contrast,738.221506792143,738.221506792143,dominant,19.685318282393457,2.6665869391876362
+44,Tooro,Western,Zhang,1,26,2030,2050,future endpoint contrast,492.3318077239335,369.2486769873202,dominant,135.39102876227514,27.499955647430628
+45,Rwenzori,Western,Zhang,1,26,2030,2050,future endpoint contrast,738.5409500352215,492.3608255453736,dominant,160.0171356191631,21.66665715848685
+UGA,Uganda,National,Zhang,1,26,2030,2050,future endpoint contrast,47111.40447380687,45019.217581815974,dominant,1931.9351417473163,4.100780189691519
+11,Buganda,Central,Zhang,1,26,2030,2050,future endpoint contrast,14140.084864315219,13278.495664815811,majority,115.70329267255987,0.8182644855587519
+12,Kampala,Central,Zhang,1,26,2030,2050,future endpoint contrast,11.077895575778491,11.077895575778491,majority,0.0,0.0
+21,Busoga,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,5173.2467094182175,4927.0758902092775,majority,67.69792049470453,1.3086157358676953
+22,Bugisu,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,4210.192407110772,4210.192407110772,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,8200.77838511539,7954.629109888899,majority,0.0,0.0
+24,Teso,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,6028.9652970751185,5905.9288651754905,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,1,26,2030,2050,future endpoint contrast,1721.0138062288881,1598.1199383103906,majority,0.0,0.0
+32,Lango,Northern,Zhang,1,26,2030,2050,future endpoint contrast,1229.9794365736248,1229.9794365736248,majority,14.759455876722335,1.1999758238103566
+33,Madi,Northern,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+34,West Nile,Northern,Zhang,1,26,2030,2050,future endpoint contrast,3073.0486351940153,3073.0486351940153,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,1,26,2030,2050,future endpoint contrast,1353.9227726485549,1230.838729637073,majority,0.0,0.0
+42,Kigezi,Western,Zhang,1,26,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+43,Bunyoro,Western,Zhang,1,26,2030,2050,future endpoint contrast,738.221506792143,738.221506792143,majority,0.0,0.0
+44,Tooro,Western,Zhang,1,26,2030,2050,future endpoint contrast,492.3318077239335,369.2486769873202,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,1,26,2030,2050,future endpoint contrast,738.5409500352215,492.3608255453736,majority,46.774214639672714,6.333327168580431
+UGA,Uganda,National,Zhang,1,26,2030,2050,future endpoint contrast,47111.40447380687,45019.217581815974,majority,244.93488368365945,0.5199057137424953
+11,Buganda,Central,Zhang,1,26,2050,2100,future endpoint contrast,17053.58160189345,9600.642016405716,dominant,1712.0819135106562,10.039427221086301
+12,Kampala,Central,Zhang,1,26,2050,2100,future endpoint contrast,363.1129349948626,0.0,dominant,339.7259837489928,93.55931750374008
+21,Busoga,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,1660.4310218328546,492.3412187746726,dominant,193.24698746728933,11.638362866406522
+22,Bugisu,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,1107.6230217802524,615.3448768839046,dominant,51.68927078643295,4.6666844016436375
+23,Bukedi,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,6094.608257902461,1664.060871949526,dominant,923.0284626278244,15.145000688616806
+24,Teso,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,1968.6286412117813,1230.4057326884597,dominant,0.0,0.0
+25,Sebei,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,1,26,2050,2100,future endpoint contrast,6242.94604130742,122.89025676569939,dominant,1246.0934717278221,19.96002309619291
+32,Lango,Northern,Zhang,1,26,2050,2100,future endpoint contrast,122.9954656393528,122.9954656393528,dominant,0.0,0.0
+33,Madi,Northern,Zhang,1,26,2050,2100,future endpoint contrast,98.28505039856779,0.0,dominant,14.742753653452635,14.999996025506912
+34,West Nile,Northern,Zhang,1,26,2050,2100,future endpoint contrast,491.70492737665177,491.70492737665177,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,1,26,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,1,26,2050,2100,future endpoint contrast,246.16335680497883,123.08359417202324,dominant,27.078390717845114,11.000171215286837
+42,Kigezi,Western,Zhang,1,26,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+43,Bunyoro,Western,Zhang,1,26,2050,2100,future endpoint contrast,369.1239162927717,246.0843829560846,dominant,0.0,0.0
+44,Tooro,Western,Zhang,1,26,2050,2100,future endpoint contrast,492.3317894790515,492.3317894790515,dominant,24.6165305410555,4.999988029841189
+45,Rwenzori,Western,Zhang,1,26,2050,2100,future endpoint contrast,264.6401482623003,123.09016259653643,dominant,141.54998566576384,53.48772157029832
+UGA,Uganda,National,Zhang,1,26,2050,2100,future endpoint contrast,36576.176175176755,15324.975295687678,dominant,4673.853750447134,12.778409990323567
+11,Buganda,Central,Zhang,1,26,2050,2100,future endpoint contrast,17053.58160189345,9600.642016405716,majority,539.09862109349,3.161204688132106
+12,Kampala,Central,Zhang,1,26,2050,2100,future endpoint contrast,363.1129349948626,0.0,majority,269.56517949374995,74.23728364222659
+21,Busoga,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,1660.4310218328546,492.3412187746726,majority,152.62830939363488,9.192089727711618
+22,Bugisu,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,1107.6230217802524,615.3448768839046,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,6094.608257902461,1664.060871949526,majority,237.53168351406924,3.8974069121846866
+24,Teso,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,1968.6286412117813,1230.4057326884597,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,1,26,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,1,26,2050,2100,future endpoint contrast,6242.94604130742,122.89025676569939,majority,108.14267325498629,1.7322378335395425
+32,Lango,Northern,Zhang,1,26,2050,2100,future endpoint contrast,122.9954656393528,122.9954656393528,majority,0.0,0.0
+33,Madi,Northern,Zhang,1,26,2050,2100,future endpoint contrast,98.28505039856779,0.0,majority,0.0,0.0
+34,West Nile,Northern,Zhang,1,26,2050,2100,future endpoint contrast,491.70492737665177,491.70492737665177,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,1,26,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,1,26,2050,2100,future endpoint contrast,246.16335680497883,123.08359417202324,majority,0.0,0.0
+42,Kigezi,Western,Zhang,1,26,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+43,Bunyoro,Western,Zhang,1,26,2050,2100,future endpoint contrast,369.1239162927717,246.0843829560846,majority,0.0,0.0
+44,Tooro,Western,Zhang,1,26,2050,2100,future endpoint contrast,492.3317894790515,492.3317894790515,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,1,26,2050,2100,future endpoint contrast,264.6401482623003,123.09016259653643,majority,0.0,0.0
+UGA,Uganda,National,Zhang,1,26,2050,2100,future endpoint contrast,36576.176175176755,15324.975295687678,majority,1306.9664667499303,3.5732725599592134
+11,Buganda,Central,Zhang,2,45,2020,2030,historical simulation endpoint contrast,25576.319130196993,11205.777047323547,dominant,3191.7131528625364,12.47917316254551
+12,Kampala,Central,Zhang,2,45,2020,2030,historical simulation endpoint contrast,4210.866901129154,979.7851065123317,dominant,1280.128484244395,30.40059242673107
+21,Busoga,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,3569.4253227585386,2338.583531293524,dominant,27.079053031505868,0.7586390128083285
+22,Bugisu,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1230.691129420255,738.4169984069571,dominant,141.52962885217065,11.500012104486476
+23,Bukedi,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1139.7204790928884,999.4024278978569,dominant,4.923155912164986,0.43196169608914636
+24,Teso,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,861.2734569335759,861.2734569335759,dominant,0.0,0.0
+25,Sebei,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1597.9635722085654,1352.1426197731853,dominant,83.5672781509937,5.229610962626284
+32,Lango,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1598.9815400057973,1475.9819516304196,dominant,63.95939338190603,4.000008241600721
+33,Madi,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1351.9828388893304,983.3054357694924,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,dominant,216.62603978131972,12.571382720411215
+42,Kigezi,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1353.5624932277904,861.3413659533246,dominant,39.377175199147224,2.909150881186574
+44,Tooro,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,dominant,83.696367610892,22.666609770000047
+45,Rwenzori,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,dominant,57.85247866961725,3.8746962291090696
+UGA,Uganda,National,Zhang,2,45,2020,2030,historical simulation endpoint contrast,46322.23359507202,24011.329020333418,dominant,5303.6692336166325,11.44951100583557
+11,Buganda,Central,Zhang,2,45,2020,2030,historical simulation endpoint contrast,25576.319130196993,11205.777047323547,majority,1334.291572340559,5.216902266304659
+12,Kampala,Central,Zhang,2,45,2020,2030,historical simulation endpoint contrast,4210.866901129154,979.7851065123317,majority,601.9069566096332,14.294133981015417
+21,Busoga,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,3569.4253227585386,2338.583531293524,majority,18.462990703299454,0.5172538723693147
+22,Bugisu,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1230.691129420255,738.4169984069571,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1139.7204790928884,999.4024278978569,majority,0.0,0.0
+24,Teso,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,861.2734569335759,861.2734569335759,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1597.9635722085654,1352.1426197731853,majority,0.0,0.0
+32,Lango,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1598.9815400057973,1475.9819516304196,majority,0.0,0.0
+33,Madi,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1351.9828388893304,983.3054357694924,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,majority,0.0,0.0
+42,Kigezi,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1353.5624932277904,861.3413659533246,majority,0.0,0.0
+44,Tooro,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,2,45,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,majority,20.925414345259767,1.4014892001283248
+UGA,Uganda,National,Zhang,2,45,2020,2030,historical simulation endpoint contrast,46322.23359507202,24011.329020333418,majority,1980.5094133865769,4.2755049998221
+11,Buganda,Central,Zhang,2,45,2020,2050,historical simulation endpoint contrast,31976.683495650523,17236.883251734922,dominant,3579.425122188532,11.193859809368305
+12,Kampala,Central,Zhang,2,45,2020,2050,historical simulation endpoint contrast,4210.866901129154,979.7851065123317,dominant,1280.128484244395,30.40059242673107
+21,Busoga,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,3569.4253227585386,2338.583531293524,dominant,27.079053031505868,0.7586390128083285
+22,Bugisu,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1230.691129420255,738.4169984069571,dominant,141.52962885217065,11.500012104486476
+23,Bukedi,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,2493.465956254809,2353.1479050597777,dominant,4.923155912164986,0.19744227507158654
+24,Teso,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1107.3558846612334,1107.3558846612334,dominant,88.5781475039885,7.999067755086403
+25,Sebei,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1720.8314732667923,1352.1426197731853,dominant,132.71443857428443,7.7122275269839164
+32,Lango,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1721.9883195399227,1598.988731164545,dominant,63.95939338190603,3.7142756809752675
+33,Madi,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,245.7571654732287,245.7571654732287,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1474.9099234062132,1106.2325202863753,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,dominant,216.62603978131972,12.571382720411215
+42,Kigezi,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1353.5624932277904,861.3413659533246,dominant,39.377175199147224,2.909150881186574
+44,Tooro,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,dominant,83.696367610892,22.666609770000047
+45,Rwenzori,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,dominant,57.85247866961725,3.8746962291090696
+UGA,Uganda,National,Zhang,2,45,2020,2050,historical simulation endpoint contrast,54814.10185993922,32011.071223100236,dominant,5829.106510869907,10.634319113290257
+11,Buganda,Central,Zhang,2,45,2020,2050,historical simulation endpoint contrast,31976.683495650523,17236.883251734922,majority,1400.7565330009888,4.380556017297792
+12,Kampala,Central,Zhang,2,45,2020,2050,historical simulation endpoint contrast,4210.866901129154,979.7851065123317,majority,601.9069566096332,14.294133981015417
+21,Busoga,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,3569.4253227585386,2338.583531293524,majority,18.462990703299454,0.5172538723693147
+22,Bugisu,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1230.691129420255,738.4169984069571,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,2493.465956254809,2353.1479050597777,majority,0.0,0.0
+24,Teso,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1107.3558846612334,1107.3558846612334,majority,49.21008194666028,4.443926530603558
+25,Sebei,Eastern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1720.8314732667923,1352.1426197731853,majority,0.0,0.0
+32,Lango,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1721.9883195399227,1598.988731164545,majority,0.0,0.0
+33,Madi,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,245.7571654732287,245.7571654732287,majority,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1474.9099234062132,1106.2325202863753,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,majority,0.0,0.0
+42,Kigezi,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1353.5624932277904,861.3413659533246,majority,0.0,0.0
+44,Tooro,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,2,45,2020,2050,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,majority,20.925414345259767,1.4014892001283248
+UGA,Uganda,National,Zhang,2,45,2020,2050,historical simulation endpoint contrast,54814.10185993922,32011.071223100236,majority,2096.184455993667,3.824170030824968
+11,Buganda,Central,Zhang,2,45,2020,2100,historical simulation endpoint contrast,105871.95150897073,82860.61123259665,dominant,14395.181519864045,13.596784903548617
+12,Kampala,Central,Zhang,2,45,2020,2100,historical simulation endpoint contrast,4722.914295611948,1330.5858794724388,dominant,1480.7635199006118,31.352750171147225
+21,Busoga,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,16430.593994018538,10708.349569289585,dominant,765.59973196937,4.659598625880976
+22,Bugisu,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,2122.933409217238,1599.8927886036784,dominant,235.0622531370834,11.072521263102402
+23,Bukedi,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,8864.21540382461,8723.897352629578,dominant,35.693032420518485,0.402664317082346
+24,Teso,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,3537.5512837151246,3445.2518149143407,dominant,108.2642760968988,3.060429868403208
+25,Sebei,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,492.23036559973656,246.11542727636098,dominant,340.8698438077032,69.25006412239222
+31,Acholi,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,3195.663626310302,2335.449976482213,dominant,390.7740896876077,12.22826102441807
+32,Lango,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,2213.990675424299,2090.991087048921,dominant,89.78911036232829,4.055532453636947
+33,Madi,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,491.51430179231164,368.64133076057436,dominant,19.659675365077973,3.9998175624572427
+34,West Nile,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,5147.963474463819,4779.28607134398,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,6892.800727985484,4307.934145516202,dominant,2291.874540910855,33.25026547779928
+42,Kigezi,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,1969.0527918504342,1845.9908071548,dominant,1235.5483806624761,62.74836234844465
+43,Bunyoro,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,3691.3018302196,3076.0399545693526,dominant,39.377175199147224,1.066755768297729
+44,Tooro,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,dominant,83.696367610892,22.666609770000047
+45,Rwenzori,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,10724.858839925402,7139.235499147479,dominant,2309.176513508797,21.531066729870908
+UGA,Uganda,National,Zhang,2,45,2020,2100,historical simulation endpoint contrast,176738.78613643668,135104.43965076786,dominant,23821.330030503414,13.478269570163343
+11,Buganda,Central,Zhang,2,45,2020,2100,historical simulation endpoint contrast,105871.95150897073,82860.61123259665,majority,7838.282165654225,7.403549338551743
+12,Kampala,Central,Zhang,2,45,2020,2100,historical simulation endpoint contrast,4722.914295611948,1330.5858794724388,majority,771.7697431469451,16.340964388534324
+21,Busoga,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,16430.593994018538,10708.349569289585,majority,411.11059374391573,2.5021042689849082
+22,Bugisu,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,2122.933409217238,1599.8927886036784,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,8864.21540382461,8723.897352629578,majority,0.0,0.0
+24,Teso,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,3537.5512837151246,3445.2518149143407,majority,49.21008194666028,1.391077556195313
+25,Sebei,Eastern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,492.23036559973656,246.11542727636098,majority,0.0,0.0
+31,Acholi,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,3195.663626310302,2335.449976482213,majority,0.0,0.0
+32,Lango,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,2213.990675424299,2090.991087048921,majority,0.0,0.0
+33,Madi,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,491.51430179231164,368.64133076057436,majority,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,5147.963474463819,4779.28607134398,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2020,2100,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,6892.800727985484,4307.934145516202,majority,857.9368548949861,12.446854170782478
+42,Kigezi,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,1969.0527918504342,1845.9908071548,majority,49.225066526831036,2.4999363516592847
+43,Bunyoro,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,3691.3018302196,3076.0399545693526,majority,0.0,0.0
+44,Tooro,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,2,45,2020,2100,historical simulation endpoint contrast,10724.858839925402,7139.235499147479,majority,1518.9366174060422,14.162765590457013
+UGA,Uganda,National,Zhang,2,45,2020,2100,historical simulation endpoint contrast,176738.78613643668,135104.43965076786,majority,11496.471123319603,6.504781080959046
+11,Buganda,Central,Zhang,2,45,2030,2050,future endpoint contrast,6769.614443712088,6400.356282669962,dominant,486.17749595881776,7.181760497607076
+12,Kampala,Central,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+21,Busoga,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+22,Bugisu,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+23,Bukedi,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,1353.745477161921,1353.745477161921,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,246.08242772765755,246.08242772765755,dominant,88.5781475039885,35.99531600932474
+25,Sebei,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,2,45,2030,2050,future endpoint contrast,122.86790105822682,0.0,dominant,49.14716042329073,40.0
+32,Lango,Northern,Zhang,2,45,2030,2050,future endpoint contrast,123.00677953412533,123.00677953412533,dominant,0.0,0.0
+33,Madi,Northern,Zhang,2,45,2030,2050,future endpoint contrast,122.87422941485643,122.87422941485643,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2030,2050,future endpoint contrast,122.9270845168829,122.9270845168829,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+42,Kigezi,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+43,Bunyoro,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+44,Tooro,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+45,Rwenzori,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+UGA,Uganda,National,Zhang,2,45,2030,2050,future endpoint contrast,8861.118343125758,8368.992281025405,dominant,623.902803886097,7.040903639099977
+11,Buganda,Central,Zhang,2,45,2030,2050,future endpoint contrast,6769.614443712088,6400.356282669962,majority,100.92789498191762,1.490895764021891
+12,Kampala,Central,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+21,Busoga,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+22,Bugisu,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+23,Bukedi,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,1353.745477161921,1353.745477161921,majority,0.0,0.0
+24,Teso,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,246.08242772765755,246.08242772765755,majority,49.21008194666028,19.99739778295819
+25,Sebei,Eastern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,2,45,2030,2050,future endpoint contrast,122.86790105822682,0.0,majority,0.0,0.0
+32,Lango,Northern,Zhang,2,45,2030,2050,future endpoint contrast,123.00677953412533,123.00677953412533,majority,0.0,0.0
+33,Madi,Northern,Zhang,2,45,2030,2050,future endpoint contrast,122.87422941485643,122.87422941485643,majority,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2030,2050,future endpoint contrast,122.9270845168829,122.9270845168829,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+42,Kigezi,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+43,Bunyoro,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+44,Tooro,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+45,Rwenzori,Western,Zhang,2,45,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+UGA,Uganda,National,Zhang,2,45,2030,2050,future endpoint contrast,8861.118343125758,8368.992281025405,majority,150.1379769285779,1.6943456922122175
+11,Buganda,Central,Zhang,2,45,2050,2100,future endpoint contrast,76258.54759117724,67863.92466517333,dominant,10973.30987543864,14.389612996914986
+12,Kampala,Central,Zhang,2,45,2050,2100,future endpoint contrast,610.5184298166181,449.2718082939308,dominant,201.8659235978895,33.06467319234312
+21,Busoga,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,13476.597297527602,8985.194664263654,dominant,851.7601311964737,6.3202907409924345
+22,Bugisu,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,892.2422797969825,861.4757901967214,dominant,93.53262428491277,10.482872914988386
+23,Bukedi,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,6370.7494475698,6247.666554024371,dominant,30.769876508353498,0.4829867625714121
+24,Teso,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,2430.1953990538905,2337.8959302531066,dominant,19.68612859291029,0.8100636105464761
+25,Sebei,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,492.23036559973656,246.11542727636098,dominant,340.8698438077032,69.25006412239222
+31,Acholi,Northern,Zhang,2,45,2050,2100,future endpoint contrast,1966.6310632927953,1229.323342347127,dominant,258.0596511133233,13.121914726661824
+32,Lango,Northern,Zhang,2,45,2050,2100,future endpoint contrast,492.0023558843762,492.0023558843762,dominant,25.82971698042226,5.249917337081291
+33,Madi,Northern,Zhang,2,45,2050,2100,future endpoint contrast,245.75713631908297,122.88416528734565,dominant,19.659675365077973,7.999635599412462
+34,West Nile,Northern,Zhang,2,45,2050,2100,future endpoint contrast,3673.0535510576065,3673.0535510576065,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,2,45,2050,2100,future endpoint contrast,5169.632763099646,2584.754368413485,dominant,2075.2485011295353,40.143054569416705
+42,Kigezi,Western,Zhang,2,45,2050,2100,future endpoint contrast,1845.9908071548,1845.9908071548,dominant,1122.3313547424925,60.798317651014
+43,Bunyoro,Western,Zhang,2,45,2050,2100,future endpoint contrast,2337.73933699181,2214.698588616028,dominant,0.0,0.0
+44,Tooro,Western,Zhang,2,45,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+45,Rwenzori,Western,Zhang,2,45,2050,2100,future endpoint contrast,9231.774601863224,4800.520172881153,dominant,2251.3240348391805,24.38668762975216
+UGA,Uganda,National,Zhang,2,45,2050,2100,future endpoint contrast,125493.6624262052,103954.77219112341,dominant,18264.247337596917,14.553920082089366
+11,Buganda,Central,Zhang,2,45,2050,2100,future endpoint contrast,76258.54759117724,67863.92466517333,majority,6449.834474848754,8.457851189910375
+12,Kampala,Central,Zhang,2,45,2050,2100,future endpoint contrast,610.5184298166181,449.2718082939308,majority,169.86278653731188,27.82271234438143
+21,Busoga,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,13476.597297527602,8985.194664263654,majority,454.19099113934533,3.370220101647399
+22,Bugisu,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,892.2422797969825,861.4757901967214,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,6370.7494475698,6247.666554024371,majority,0.0,0.0
+24,Teso,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,2430.1953990538905,2337.8959302531066,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,2,45,2050,2100,future endpoint contrast,492.23036559973656,246.11542727636098,majority,0.0,0.0
+31,Acholi,Northern,Zhang,2,45,2050,2100,future endpoint contrast,1966.6310632927953,1229.323342347127,majority,0.0,0.0
+32,Lango,Northern,Zhang,2,45,2050,2100,future endpoint contrast,492.0023558843762,492.0023558843762,majority,0.0,0.0
+33,Madi,Northern,Zhang,2,45,2050,2100,future endpoint contrast,245.75713631908297,122.88416528734565,majority,0.0,0.0
+34,West Nile,Northern,Zhang,2,45,2050,2100,future endpoint contrast,3673.0535510576065,3673.0535510576065,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,2,45,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,2,45,2050,2100,future endpoint contrast,5169.632763099646,2584.754368413485,majority,857.9368548949861,16.595702136114173
+42,Kigezi,Western,Zhang,2,45,2050,2100,future endpoint contrast,1845.9908071548,1845.9908071548,majority,44.30258713900567,2.3999354150245544
+43,Bunyoro,Western,Zhang,2,45,2050,2100,future endpoint contrast,2337.73933699181,2214.698588616028,majority,0.0,0.0
+44,Tooro,Western,Zhang,2,45,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+45,Rwenzori,Western,Zhang,2,45,2050,2100,future endpoint contrast,9231.774601863224,4800.520172881153,majority,1498.0112030607825,16.22668736689523
+UGA,Uganda,National,Zhang,2,45,2050,2100,future endpoint contrast,125493.6624262052,103954.77219112341,majority,9474.138897620185,7.549495898401499
+11,Buganda,Central,Zhang,3,70,2020,2030,historical simulation endpoint contrast,28738.326352329783,14121.60656434929,dominant,3556.0274455720464,12.373815378026576
+12,Kampala,Central,Zhang,3,70,2020,2030,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,dominant,1280.128484244395,30.127587303464697
+21,Busoga,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,5292.516106250169,4061.6743147851553,dominant,27.079053031505868,0.5116480042361515
+22,Bugisu,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1722.9651947580305,1230.6910637447324,dominant,158.7593779721345,9.214311377568501
+23,Bukedi,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,2616.6477309388038,2476.3296797437724,dominant,18.459228739531337,0.7054533371562597
+24,Teso,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,2337.747062363017,2337.747062363017,dominant,162.41832016034792,6.947643001042804
+25,Sebei,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1966.8494076703905,1721.0284552350104,dominant,51.61590236820352,2.624293561414003
+32,Lango,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1721.9866813865306,1598.9870930111529,dominant,98.39878660805368,5.714259446468176
+33,Madi,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1474.8956164231595,1106.2182133033214,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,dominant,216.62603978131972,12.571382720411215
+42,Kigezi,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1599.742558143364,1107.5214308688983,dominant,51.6847197794061,3.230814828067747
+44,Tooro,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,dominant,83.696367610892,22.666609770000047
+45,Rwenzori,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1616.174462694269,492.3595519931361,dominant,57.85247866961725,3.579593664236803
+UGA,Uganda,National,Zhang,3,70,2020,2030,historical simulation endpoint contrast,55675.237895459795,33118.155615614145,dominant,5875.963230457437,10.553997526675337
+11,Buganda,Central,Zhang,3,70,2020,2030,historical simulation endpoint contrast,28738.326352329783,14121.60656434929,majority,1464.7411329098181,5.096821279542165
+12,Kampala,Central,Zhang,3,70,2020,2030,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,majority,601.9069566096332,14.165768988823954
+21,Busoga,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,5292.516106250169,4061.6743147851553,majority,18.462990703299454,0.3488509119791942
+22,Bugisu,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1722.9651947580305,1230.6910637447324,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,2616.6477309388038,2476.3296797437724,majority,0.0,0.0
+24,Teso,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,2337.747062363017,2337.747062363017,majority,86.12724424161851,3.6841985871029297
+25,Sebei,Eastern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1966.8494076703905,1721.0284552350104,majority,0.0,0.0
+32,Lango,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1721.9866813865306,1598.9870930111529,majority,0.0,0.0
+33,Madi,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1474.8956164231595,1106.2182133033214,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,majority,0.0,0.0
+42,Kigezi,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1599.742558143364,1107.5214308688983,majority,0.0,0.0
+44,Tooro,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,3,70,2020,2030,historical simulation endpoint contrast,1616.174462694269,492.3595519931361,majority,20.925414345259767,1.294749720916622
+UGA,Uganda,National,Zhang,3,70,2020,2030,historical simulation endpoint contrast,55675.237895459795,33118.155615614145,majority,2197.086218197455,3.9462538486550818
+11,Buganda,Central,Zhang,3,70,2020,2050,historical simulation endpoint contrast,32061.6073749308,17321.80567865927,dominant,3797.2647604347176,11.8436506193505
+12,Kampala,Central,Zhang,3,70,2020,2050,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,dominant,1280.128484244395,30.127587303464697
+21,Busoga,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,6277.180229018046,4923.254394541547,dominant,27.079053031505868,0.43138880904399185
+22,Bugisu,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1722.9651947580305,1230.6910637447324,dominant,158.7593779721345,9.214311377568501
+23,Bukedi,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,2862.822425510211,2722.5043743151796,dominant,18.459228739531337,0.6447912582716877
+24,Teso,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,2460.783494262645,2460.783494262645,dominant,162.41832016034792,6.60026859490194
+25,Sebei,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1966.8494076703905,1721.0284552350104,dominant,51.61590236820352,2.624293561414003
+32,Lango,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1721.9866813865306,1598.9870930111529,dominant,98.39878660805368,5.714259446468176
+33,Madi,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1474.8956164231595,1106.2182133033214,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,dominant,216.62603978131972,12.571382720411215
+42,Kigezi,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1599.742558143364,1107.5214308688983,dominant,51.6847197794061,3.230814828067747
+44,Tooro,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,dominant,83.696367610892,22.666609770000047
+45,Rwenzori,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1616.174462694269,492.3595519931361,dominant,57.85247866961725,3.579593664236803
+UGA,Uganda,National,Zhang,3,70,2020,2050,historical simulation endpoint contrast,60352.394167299724,37549.14593615156,dominant,6117.200545320107,10.135804270436951
+11,Buganda,Central,Zhang,3,70,2020,2050,historical simulation endpoint contrast,32061.6073749308,17321.80567865927,majority,1481.9726591858262,4.622265633333752
+12,Kampala,Central,Zhang,3,70,2020,2050,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,majority,601.9069566096332,14.165768988823954
+21,Busoga,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,6277.180229018046,4923.254394541547,majority,18.462990703299454,0.29412873343908535
+22,Bugisu,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1722.9651947580305,1230.6910637447324,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,2862.822425510211,2722.5043743151796,majority,0.0,0.0
+24,Teso,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,2460.783494262645,2460.783494262645,majority,86.12724424161851,3.4999927641917914
+25,Sebei,Eastern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1966.8494076703905,1721.0284552350104,majority,0.0,0.0
+32,Lango,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1721.9866813865306,1598.9870930111529,majority,0.0,0.0
+33,Madi,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1474.8956164231595,1106.2182133033214,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,majority,0.0,0.0
+42,Kigezi,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1599.742558143364,1107.5214308688983,majority,0.0,0.0
+44,Tooro,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,3,70,2020,2050,historical simulation endpoint contrast,1616.174462694269,492.3595519931361,majority,20.925414345259767,1.294749720916622
+UGA,Uganda,National,Zhang,3,70,2020,2050,historical simulation endpoint contrast,60352.394167299724,37549.14593615156,majority,2214.317744473463,3.6689807836541966
+11,Buganda,Central,Zhang,3,70,2020,2100,historical simulation endpoint contrast,39939.08701876631,24830.021319229334,dominant,4018.821703125456,10.062377493098726
+12,Kampala,Central,Zhang,3,70,2020,2100,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,dominant,1280.128484244395,30.127587303464697
+21,Busoga,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,8246.53375536195,6892.607920885453,dominant,161.24292762084585,1.9552812418430308
+22,Bugisu,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2092.170481030704,1599.896350017406,dominant,158.7593779721345,7.588262018395459
+23,Bukedi,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,4339.790999132563,4199.472947937532,dominant,18.459228739531337,0.4253483345907894
+24,Teso,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2706.869949786568,2706.869949786568,dominant,162.41832016034792,6.000226208619823
+25,Sebei,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,3196.1361021321545,2704.5096678929212,dominant,164.67801427824415,5.152409315998365
+32,Lango,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2582.9747737589896,2459.975185383612,dominant,175.88749273146914,6.809493244701767
+33,Madi,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,248.22173866432357,248.22173866432357,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,1597.8216065719064,1229.1442034520683,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,123.04994336690903,0.0,dominant,0.0,0.0
+41,Ankole,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2461.673996423932,2215.5061329962036,dominant,334.78659218647795,13.599956479729713
+42,Kigezi,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,1968.8586952434794,1230.5609642055856,dominant,51.6847197794061,2.62511067474116
+44,Tooro,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,615.4149129176587,492.3320193722293,dominant,173.54670408574458,28.199951031892656
+45,Rwenzori,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,1616.174462694269,492.3595519931361,dominant,57.85247866961725,3.579593664236803
+UGA,Uganda,National,Zhang,3,70,2020,2100,historical simulation endpoint contrast,76106.86464990268,52319.42038655488,dominant,6871.483069513653,9.028729669948952
+11,Buganda,Central,Zhang,3,70,2020,2100,historical simulation endpoint contrast,39939.08701876631,24830.021319229334,majority,1520.1299258898553,3.806120868951228
+12,Kampala,Central,Zhang,3,70,2020,2100,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,majority,601.9069566096332,14.165768988823954
+21,Busoga,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,8246.53375536195,6892.607920885453,majority,66.46698701200097,0.8059990898452783
+22,Bugisu,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2092.170481030704,1599.896350017406,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,4339.790999132563,4199.472947937532,majority,0.0,0.0
+24,Teso,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2706.869949786568,2706.869949786568,majority,86.12724424161851,3.181802075434377
+25,Sebei,Eastern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,3196.1361021321545,2704.5096678929212,majority,0.0,0.0
+32,Lango,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2582.9747737589896,2459.975185383612,majority,0.0,0.0
+33,Madi,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,248.22173866432357,248.22173866432357,majority,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,1597.8216065719064,1229.1442034520683,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2020,2100,historical simulation endpoint contrast,123.04994336690903,0.0,majority,0.0,0.0
+41,Ankole,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,2461.673996423932,2215.5061329962036,majority,0.0,0.0
+42,Kigezi,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,1968.8586952434794,1230.5609642055856,majority,0.0,0.0
+44,Tooro,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,615.4149129176587,492.3320193722293,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,3,70,2020,2100,historical simulation endpoint contrast,1616.174462694269,492.3595519931361,majority,20.925414345259767,1.294749720916622
+UGA,Uganda,National,Zhang,3,70,2020,2100,historical simulation endpoint contrast,76106.86464990268,52319.42038655488,majority,2300.4790074861935,3.022695808148937
+11,Buganda,Central,Zhang,3,70,2030,2050,future endpoint contrast,3815.6208328540947,3692.5389245630663,dominant,339.70284149549343,8.902950696004948
+12,Kampala,Central,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+21,Busoga,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,1353.9192550250502,1230.835212013568,dominant,0.0,0.0
+22,Bugisu,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+23,Bukedi,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,246.17469457140714,246.17469457140714,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,123.03643189962804,123.03643189962804,dominant,0.0,0.0
+25,Sebei,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+32,Lango,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+33,Madi,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+34,West Nile,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+35,Karamoja,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+42,Kigezi,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+43,Bunyoro,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+44,Tooro,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+45,Rwenzori,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+UGA,Uganda,National,Zhang,3,70,2030,2050,future endpoint contrast,5538.751214350181,5292.585263047669,dominant,339.70284149549343,6.133202744607264
+11,Buganda,Central,Zhang,3,70,2030,2050,future endpoint contrast,3815.6208328540947,3692.5389245630663,majority,51.694460597496004,1.3548112577744893
+12,Kampala,Central,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+21,Busoga,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,1353.9192550250502,1230.835212013568,majority,0.0,0.0
+22,Bugisu,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+23,Bukedi,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,246.17469457140714,246.17469457140714,majority,0.0,0.0
+24,Teso,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,123.03643189962804,123.03643189962804,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+32,Lango,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+33,Madi,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+34,West Nile,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+35,Karamoja,Northern,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+42,Kigezi,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+43,Bunyoro,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+44,Tooro,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+45,Rwenzori,Western,Zhang,3,70,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+UGA,Uganda,National,Zhang,3,70,2030,2050,future endpoint contrast,5538.751214350181,5292.585263047669,majority,51.694460597496004,0.9333233900010243
+11,Buganda,Central,Zhang,3,70,2050,2100,future endpoint contrast,8123.65513756767,7754.391134302228,dominant,231.40402666473852,2.8485210505135248
+12,Kampala,Central,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+21,Busoga,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,1969.3535263439014,1969.3535263439014,dominant,134.16387458933997,6.8125845763413935
+22,Bugisu,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,369.20528627267333,369.20528627267333,dominant,0.0,0.0
+23,Bukedi,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,1476.9685736223516,1476.9685736223516,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,246.08645552392304,246.08645552392304,dominant,0.0,0.0
+25,Sebei,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,3,70,2050,2100,future endpoint contrast,1352.2359185880005,1106.430436784148,dominant,113.06211191004061,8.361123259327384
+32,Lango,Northern,Zhang,3,70,2050,2100,future endpoint contrast,860.9880923724593,860.9880923724593,dominant,77.48870612341547,8.999974193591314
+33,Madi,Northern,Zhang,3,70,2050,2100,future endpoint contrast,125.3388026059513,122.88170318500995,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2050,2100,future endpoint contrast,122.92599014874696,122.92599014874696,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2050,2100,future endpoint contrast,123.04994336690903,0.0,dominant,0.0,0.0
+41,Ankole,Western,Zhang,3,70,2050,2100,future endpoint contrast,738.5060315380953,738.5060315380953,dominant,118.16055240515821,15.99994412490631
+42,Kigezi,Western,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+43,Bunyoro,Western,Zhang,3,70,2050,2100,future endpoint contrast,369.1161371001154,123.03953333668709,dominant,0.0,0.0
+44,Tooro,Western,Zhang,3,70,2050,2100,future endpoint contrast,246.165305410555,246.165305410555,dominant,89.85033647485257,36.5
+45,Rwenzori,Western,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+UGA,Uganda,National,Zhang,3,70,2050,2100,future endpoint contrast,16123.595200461352,15136.942068840779,dominant,764.1296081675454,4.739201143834726
+11,Buganda,Central,Zhang,3,70,2050,2100,future endpoint contrast,8123.65513756767,7754.391134302228,majority,38.15726670402901,0.4697056442926971
+12,Kampala,Central,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+21,Busoga,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,1969.3535263439014,1969.3535263439014,majority,48.00399630870152,2.437550986481375
+22,Bugisu,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,369.20528627267333,369.20528627267333,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,1476.9685736223516,1476.9685736223516,majority,0.0,0.0
+24,Teso,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,246.08645552392304,246.08645552392304,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,3,70,2050,2100,future endpoint contrast,1352.2359185880005,1106.430436784148,majority,0.0,0.0
+32,Lango,Northern,Zhang,3,70,2050,2100,future endpoint contrast,860.9880923724593,860.9880923724593,majority,0.0,0.0
+33,Madi,Northern,Zhang,3,70,2050,2100,future endpoint contrast,125.3388026059513,122.88170318500995,majority,0.0,0.0
+34,West Nile,Northern,Zhang,3,70,2050,2100,future endpoint contrast,122.92599014874696,122.92599014874696,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,3,70,2050,2100,future endpoint contrast,123.04994336690903,0.0,majority,0.0,0.0
+41,Ankole,Western,Zhang,3,70,2050,2100,future endpoint contrast,738.5060315380953,738.5060315380953,majority,0.0,0.0
+42,Kigezi,Western,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+43,Bunyoro,Western,Zhang,3,70,2050,2100,future endpoint contrast,369.1161371001154,123.03953333668709,majority,0.0,0.0
+44,Tooro,Western,Zhang,3,70,2050,2100,future endpoint contrast,246.165305410555,246.165305410555,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,3,70,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+UGA,Uganda,National,Zhang,3,70,2050,2100,future endpoint contrast,16123.595200461352,15136.942068840779,majority,86.16126301273053,0.5343799688686377
+11,Buganda,Central,Zhang,4,34,2020,2030,historical simulation endpoint contrast,24345.474882963055,9974.932800089584,dominant,3311.1094627790226,13.600512944178117
+12,Kampala,Central,Zhang,4,34,2020,2030,historical simulation endpoint contrast,4210.866901129154,979.7851065123317,dominant,1280.128484244395,30.40059242673107
+21,Busoga,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,3200.177196773151,1969.335405308137,dominant,27.079053031505868,0.8461735512274323
+22,Bugisu,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,dominant,141.52962885217065,16.428588407513917
+23,Bukedi,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,755.7070997759694,615.3890485809378,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,738.2357735153169,738.2357735153169,dominant,0.0,0.0
+25,Sebei,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1352.1770364445806,1106.3560840092002,dominant,27.03665094206941,1.999490467103308
+32,Lango,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1229.9852302862407,1106.985641910863,dominant,44.2795900023551,3.6000098954074766
+33,Madi,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1106.1264884099899,737.4490852901519,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,dominant,216.62603978131972,12.571382720411215
+42,Kigezi,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,861.4074284865931,369.1863012121275,dominant,39.377175199147224,4.571260230287193
+44,Tooro,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,dominant,83.696367610892,22.666609770000047
+45,Rwenzori,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,dominant,57.85247866961725,3.8746962291090696
+UGA,Uganda,National,Zhang,4,34,2020,2030,historical simulation endpoint contrast,42493.08857600997,20182.18400127135,dominant,5341.931957032479,12.571296029652071
+11,Buganda,Central,Zhang,4,34,2020,2030,historical simulation endpoint contrast,24345.474882963055,9974.932800089584,majority,1368.7564990782325,5.622221401136387
+12,Kampala,Central,Zhang,4,34,2020,2030,historical simulation endpoint contrast,4210.866901129154,979.7851065123317,majority,601.9069566096332,14.294133981015417
+21,Busoga,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,3200.177196773151,1969.335405308137,majority,18.462990703299454,0.576936512200522
+22,Bugisu,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,755.7070997759694,615.3890485809378,majority,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,738.2357735153169,738.2357735153169,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1352.1770364445806,1106.3560840092002,majority,0.0,0.0
+32,Lango,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1229.9852302862407,1106.985641910863,majority,0.0,0.0
+33,Madi,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1106.1264884099899,737.4490852901519,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,majority,0.0,0.0
+42,Kigezi,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,861.4074284865931,369.1863012121275,majority,0.0,0.0
+44,Tooro,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,4,34,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,majority,20.925414345259767,1.4014892001283248
+UGA,Uganda,National,Zhang,4,34,2020,2030,historical simulation endpoint contrast,42493.08857600997,20182.18400127135,majority,2014.9743401242504,4.741887228366428
+11,Buganda,Central,Zhang,4,34,2020,2050,historical simulation endpoint contrast,29835.11756384111,15095.315287351968,dominant,3553.5933340606466,11.91077369296996
+12,Kampala,Central,Zhang,4,34,2020,2050,historical simulation endpoint contrast,4260.102124931107,1029.0203303142855,dominant,1280.128484244395,30.049244048699812
+21,Busoga,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,5046.472723824928,3692.5450501969813,dominant,438.1899690296381,8.683093974944068
+22,Bugisu,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,dominant,141.52962885217065,16.428588407513917
+23,Bukedi,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,987.1102491718083,846.7921979767767,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1599.50198752152,1599.50198752152,dominant,19.68612859291029,1.2307661226113624
+25,Sebei,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1597.962368490964,1352.141416055584,dominant,66.36191946299303,4.152908777549118
+32,Lango,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1229.9852302862407,1106.985641910863,dominant,44.2795900023551,3.6000098954074766
+33,Madi,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1474.8956346495506,1106.2182315297125,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1969.3274901517486,1723.15962672402,dominant,216.62603978131972,11.00000080558604
+42,Kigezi,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,861.4074284865931,369.1863012121275,dominant,39.377175199147224,4.571260230287193
+44,Tooro,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,492.33342792334855,369.25053437791917,dominant,83.696367610892,16.99993599133039
+45,Rwenzori,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,dominant,57.85247866961725,3.8746962291090696
+UGA,Uganda,National,Zhang,4,34,2020,2050,historical simulation endpoint contrast,51954.729195111904,29151.47854459468,dominant,6054.538141426068,11.653488017787035
+11,Buganda,Central,Zhang,4,34,2020,2050,historical simulation endpoint contrast,29835.11756384111,15095.315287351968,majority,1411.8381135706586,4.732135244815479
+12,Kampala,Central,Zhang,4,34,2020,2050,historical simulation endpoint contrast,4260.102124931107,1029.0203303142855,majority,601.9069566096332,14.128932569177952
+21,Busoga,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,5046.472723824928,3692.5450501969813,majority,258.482919517086,5.1220512556574604
+22,Bugisu,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,987.1102491718083,846.7921979767767,majority,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1599.50198752152,1599.50198752152,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1597.962368490964,1352.141416055584,majority,0.0,0.0
+32,Lango,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1229.9852302862407,1106.985641910863,majority,0.0,0.0
+33,Madi,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1474.8956346495506,1106.2182315297125,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1969.3274901517486,1723.15962672402,majority,0.0,0.0
+42,Kigezi,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,861.4074284865931,369.1863012121275,majority,0.0,0.0
+44,Tooro,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,492.33342792334855,369.25053437791917,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,4,34,2020,2050,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,majority,20.925414345259767,1.4014892001283248
+UGA,Uganda,National,Zhang,4,34,2020,2050,historical simulation endpoint contrast,51954.729195111904,29151.47854459468,majority,2298.075883430463,4.423227527180865
+11,Buganda,Central,Zhang,4,34,2020,2100,historical simulation endpoint contrast,36358.63197843381,21126.476072450772,dominant,4199.801512763391,11.551043821600633
+12,Kampala,Central,Zhang,4,34,2020,2100,historical simulation endpoint contrast,4260.102124931107,1029.0203303142855,dominant,1280.128484244395,30.049244048699812
+21,Busoga,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,7015.81794115017,5661.890267522224,dominant,448.0366565634001,6.386092973358274
+22,Bugisu,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,dominant,141.52962885217065,16.428588407513917
+23,Bukedi,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,3078.294054952889,2937.9760037578576,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,4552.485582911131,4552.485582911131,dominant,34.45079903433061,0.7567470210921724
+25,Sebei,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,2704.110020226885,2335.3976036636177,dominant,290.0259008599237,10.725373549541798
+32,Lango,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1967.9849095871034,1844.9853212117257,dominant,110.69866372027302,5.624975231314062
+33,Madi,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,3441.6550992276125,3072.977696107775,dominant,24.583645500586034,0.714297185272957
+35,Karamoja,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1969.3274901517486,1723.15962672402,dominant,216.62603978131972,11.00000080558604
+42,Kigezi,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1599.6353168999838,1107.414189625518,dominant,39.377175199147224,2.4616345227647445
+44,Tooro,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,492.33342792334855,369.25053437791917,dominant,83.696367610892,16.99993599133039
+45,Rwenzori,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,dominant,57.85247866961725,3.8746962291090696
+UGA,Uganda,National,Zhang,4,34,2020,2100,historical simulation endpoint contrast,70040.89091222876,46622.39516808977,dominant,7040.0243787194295,10.051306154202958
+11,Buganda,Central,Zhang,4,34,2020,2100,historical simulation endpoint contrast,36358.63197843381,21126.476072450772,majority,1633.4002223332675,4.492468867646401
+12,Kampala,Central,Zhang,4,34,2020,2100,historical simulation endpoint contrast,4260.102124931107,1029.0203303142855,majority,601.9069566096332,14.128932569177952
+21,Busoga,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,7015.81794115017,5661.890267522224,majority,258.482919517086,3.6842877293179934
+22,Bugisu,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,861.4838070167943,369.2096760034964,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,3078.294054952889,2937.9760037578576,majority,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,4552.485582911131,4552.485582911131,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,2704.110020226885,2335.3976036636177,majority,0.0,0.0
+32,Lango,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1967.9849095871034,1844.9853212117257,majority,0.0,0.0
+33,Madi,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,3441.6550992276125,3072.977696107775,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2020,2100,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1969.3274901517486,1723.15962672402,majority,0.0,0.0
+42,Kigezi,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1599.6353168999838,1107.414189625518,majority,0.0,0.0
+44,Tooro,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,492.33342792334855,369.25053437791917,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,4,34,2020,2100,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,majority,20.925414345259767,1.4014892001283248
+UGA,Uganda,National,Zhang,4,34,2020,2100,historical simulation endpoint contrast,70040.89091222876,46622.39516808977,majority,2519.6379921930716,3.597381414451935
+11,Buganda,Central,Zhang,4,34,2030,2050,future endpoint contrast,6720.50271775975,6351.2425241440715,dominant,482.5014172416991,7.179543517877465
+12,Kampala,Central,Zhang,4,34,2030,2050,future endpoint contrast,49.23522380195386,49.23522380195386,dominant,0.0,0.0
+21,Busoga,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,2215.549885697232,2092.4640035343,dominant,425.88094729877525,19.22235874931567
+22,Bugisu,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+23,Bukedi,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,231.40314939583897,231.40314939583897,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,861.2662140062034,861.2662140062034,dominant,19.68612859291029,2.285719359794659
+25,Sebei,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,4,34,2030,2050,future endpoint contrast,245.78533204638362,245.78533204638362,dominant,39.325268520923615,15.999843519344884
+32,Lango,Northern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+33,Madi,Northern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+34,West Nile,Northern,Zhang,4,34,2030,2050,future endpoint contrast,368.7691462395609,368.7691462395609,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,4,34,2030,2050,future endpoint contrast,246.1595252659112,246.1595252659112,dominant,0.0,0.0
+42,Kigezi,Western,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+43,Bunyoro,Western,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+44,Tooro,Western,Zhang,4,34,2030,2050,future endpoint contrast,123.08382041624486,123.08382041624486,dominant,0.0,0.0
+45,Rwenzori,Western,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+UGA,Uganda,National,Zhang,4,34,2030,2050,future endpoint contrast,11061.755014629078,10569.408938850469,dominant,967.3937616543083,8.745391308837867
+11,Buganda,Central,Zhang,4,34,2030,2050,future endpoint contrast,6720.50271775975,6351.2425241440715,majority,200.63309848891421,2.9853882501783193
+12,Kampala,Central,Zhang,4,34,2030,2050,future endpoint contrast,49.23522380195386,49.23522380195386,majority,0.0,0.0
+21,Busoga,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,2215.549885697232,2092.4640035343,majority,240.01992881378652,10.833424711547508
+22,Bugisu,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+23,Bukedi,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,231.40314939583897,231.40314939583897,majority,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,861.2662140062034,861.2662140062034,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,4,34,2030,2050,future endpoint contrast,245.78533204638362,245.78533204638362,majority,0.0,0.0
+32,Lango,Northern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+33,Madi,Northern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+34,West Nile,Northern,Zhang,4,34,2030,2050,future endpoint contrast,368.7691462395609,368.7691462395609,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,4,34,2030,2050,future endpoint contrast,246.1595252659112,246.1595252659112,majority,0.0,0.0
+42,Kigezi,Western,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+43,Bunyoro,Western,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+44,Tooro,Western,Zhang,4,34,2030,2050,future endpoint contrast,123.08382041624486,123.08382041624486,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,4,34,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+UGA,Uganda,National,Zhang,4,34,2030,2050,future endpoint contrast,11061.755014629078,10569.408938850469,majority,440.6530273027007,3.9835724685634495
+11,Buganda,Central,Zhang,4,34,2050,2100,future endpoint contrast,6769.6941668694135,6277.340537375518,dominant,774.2217252050458,11.436583486947653
+12,Kampala,Central,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+21,Busoga,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,2092.4324861546897,2092.4324861546897,dominant,9.846687533761978,0.4705856747549096
+22,Bugisu,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+23,Bukedi,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,2091.183805781081,2091.183805781081,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,2952.983595389611,2952.983595389611,dominant,14.764670441420316,0.49999161744318105
+25,Sebei,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,4,34,2050,2100,future endpoint contrast,1352.0481246704935,1229.1566605426074,dominant,223.6639813969307,16.54260505345841
+32,Lango,Northern,Zhang,4,34,2050,2100,future endpoint contrast,737.9996793008626,737.9996793008626,dominant,66.41907371791791,8.999878398435
+33,Madi,Northern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+34,West Nile,Northern,Zhang,4,34,2050,2100,future endpoint contrast,1966.7594645780623,1966.7594645780623,dominant,24.583645500586034,1.2499568932218192
+35,Karamoja,Northern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+42,Kigezi,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+43,Bunyoro,Western,Zhang,4,34,2050,2100,future endpoint contrast,738.2278884133905,738.2278884133905,dominant,0.0,0.0
+44,Tooro,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+45,Rwenzori,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+UGA,Uganda,National,Zhang,4,34,2050,2100,future endpoint contrast,18701.329211157605,18086.084117535822,dominant,1113.4997837956628,5.95412107462033
+11,Buganda,Central,Zhang,4,34,2050,2100,future endpoint contrast,6769.6941668694135,6277.340537375518,majority,290.49248333582847,4.291072479425821
+12,Kampala,Central,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+21,Busoga,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,2092.4324861546897,2092.4324861546897,majority,0.0,0.0
+22,Bugisu,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+23,Bukedi,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,2091.183805781081,2091.183805781081,majority,0.0,0.0
+24,Teso,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,2952.983595389611,2952.983595389611,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,4,34,2050,2100,future endpoint contrast,1352.0481246704935,1229.1566605426074,majority,0.0,0.0
+32,Lango,Northern,Zhang,4,34,2050,2100,future endpoint contrast,737.9996793008626,737.9996793008626,majority,0.0,0.0
+33,Madi,Northern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+34,West Nile,Northern,Zhang,4,34,2050,2100,future endpoint contrast,1966.7594645780623,1966.7594645780623,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+42,Kigezi,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+43,Bunyoro,Western,Zhang,4,34,2050,2100,future endpoint contrast,738.2278884133905,738.2278884133905,majority,0.0,0.0
+44,Tooro,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+45,Rwenzori,Western,Zhang,4,34,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+UGA,Uganda,National,Zhang,4,34,2050,2100,future endpoint contrast,18701.329211157605,18086.084117535822,majority,290.49248333582847,1.55332532814039
+11,Buganda,Central,Zhang,5,85,2020,2030,historical simulation endpoint contrast,32629.152407822312,17027.729331124545,dominant,5286.647418232856,16.202221106318003
+12,Kampala,Central,Zhang,5,85,2020,2030,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,dominant,1280.128484244395,30.127587303464697
+21,Busoga,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,9402.01681046016,8171.175018995148,dominant,55.38780366953361,0.5891055587978978
+22,Bugisu,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,7293.044604226453,6770.0039836128935,dominant,476.27701816558516,6.530564997361648
+23,Bukedi,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,7214.820299688408,7074.502248493377,dominant,150.14280430992955,2.08103317994509
+24,Teso,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,3918.9567843191235,3826.6573155183396,dominant,34.45079903433061,0.8790808608091366
+25,Sebei,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1352.1770364445806,1106.3560840092002,dominant,27.03665094206941,1.999490467103308
+32,Lango,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1352.984001408434,1229.9844130330564,dominant,63.95939338190603,4.727283790150168
+33,Madi,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1966.5676953548013,1597.890292234963,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,dominant,216.62603978131972,12.571382720411215
+42,Kigezi,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,dominant,113.21702591998351,92.0
+43,Bunyoro,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1353.564335850306,861.3432085758402,dominant,39.377175199147224,2.9091469209264127
+44,Tooro,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,dominant,83.696367610892,22.666609770000047
+45,Rwenzori,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,dominant,57.85247866961725,3.8746962291090696
+UGA,Uganda,National,Zhang,5,85,2020,2030,historical simulation endpoint contrast,74563.75493613904,50898.90340917507,dominant,7884.799459161563,10.574574021808033
+11,Buganda,Central,Zhang,5,85,2020,2030,historical simulation endpoint contrast,32629.152407822312,17027.729331124545,majority,2165.135454987198,6.635585956772023
+12,Kampala,Central,Zhang,5,85,2020,2030,historical simulation endpoint contrast,4249.024229355329,1017.942434738507,majority,601.9069566096332,14.165768988823954
+21,Busoga,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,9402.01681046016,8171.175018995148,majority,27.078533984349733,0.2880077171764218
+22,Bugisu,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,7293.044604226453,6770.0039836128935,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,7214.820299688408,7074.502248493377,majority,19.69075476725483,0.27292093149021646
+24,Teso,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,3918.9567843191235,3826.6573155183396,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1352.1770364445806,1106.3560840092002,majority,0.0,0.0
+32,Lango,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1352.984001408434,1229.9844130330564,majority,0.0,0.0
+33,Madi,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1966.5676953548013,1597.890292234963,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2020,2030,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1723.1679648858374,1477.0001014581087,majority,0.0,0.0
+42,Kigezi,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,123.06198469563425,0.0,majority,4.92247938782537,4.0
+43,Bunyoro,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1353.564335850306,861.3432085758402,majority,0.0,0.0
+44,Tooro,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,369.2496075071037,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,5,85,2020,2030,historical simulation endpoint contrast,1493.0842380621818,369.26932736104874,majority,20.925414345259767,1.4014892001283248
+UGA,Uganda,National,Zhang,5,85,2020,2030,historical simulation endpoint contrast,74563.75493613904,50898.90340917507,majority,2839.659594081521,3.808364528467724
+11,Buganda,Central,Zhang,5,85,2020,2050,historical simulation endpoint contrast,93952.00755422894,70817.55030220818,dominant,14067.81346942785,14.973403800134799
+12,Kampala,Central,Zhang,5,85,2020,2050,historical simulation endpoint contrast,4287.181826814896,1017.942434738507,dominant,1318.2860817039623,30.749479144050323
+21,Busoga,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,16847.438840606814,8417.342207339198,dominant,372.9469170121691,2.21367129176494
+22,Bugisu,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,7293.044604226453,6770.0039836128935,dominant,476.27701816558516,6.530564997361648
+23,Bukedi,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,7571.7711029698185,7431.453051774787,dominant,150.14280430992955,1.9829284624179957
+24,Teso,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,3918.9567843191235,3826.6573155183396,dominant,34.45079903433061,0.8790808608091366
+25,Sebei,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,1720.9284512708307,1106.3560840092002,dominant,109.3763440544988,6.355659003355377
+32,Lango,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,1352.984001408434,1229.9844130330564,dominant,63.95939338190603,4.727283790150168
+33,Madi,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,2089.495870594472,1720.8184674746333,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,6031.287179077792,2954.0600666443365,dominant,2085.1189866611967,34.57170790829463
+42,Kigezi,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,861.4370747424423,738.375090046808,dominant,584.5467180703995,67.85715813835512
+43,Bunyoro,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,1353.564335850306,861.3432085758402,dominant,39.377175199147224,2.9091469209264127
+44,Tooro,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,492.33273824371696,246.16671396167428,dominant,83.696367610892,16.99995980552896
+45,Rwenzori,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,6057.273800462671,2717.8321131691955,dominant,1896.8236565455495,31.31480793225271
+UGA,Uganda,National,Zhang,5,85,2020,2050,historical simulation endpoint contrast,153952.58710087507,109978.76838816503,dominant,21282.815731177416,13.824266374446944
+11,Buganda,Central,Zhang,5,85,2020,2050,historical simulation endpoint contrast,93952.00755422894,70817.55030220818,majority,7434.575934335149,7.913163462785959
+12,Kampala,Central,Zhang,5,85,2020,2050,historical simulation endpoint contrast,4287.181826814896,1017.942434738507,majority,640.0645540692005,14.929727264325706
+21,Busoga,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,16847.438840606814,8417.342207339198,majority,103.39163342958938,0.6136934783249547
+22,Bugisu,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,7293.044604226453,6770.0039836128935,majority,0.0,0.0
+23,Bukedi,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,7571.7711029698185,7431.453051774787,majority,19.69075476725483,0.2600548075143433
+24,Teso,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,3918.9567843191235,3826.6573155183396,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,1720.9284512708307,1106.3560840092002,majority,34.41061801713467,1.9995379814729615
+32,Lango,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,1352.984001408434,1229.9844130330564,majority,0.0,0.0
+33,Madi,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,122.88293605837227,122.88293605837227,majority,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,2089.495870594472,1720.8184674746333,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2020,2050,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,6031.287179077792,2954.0600666443365,majority,1006.876187955606,16.694217304863297
+42,Kigezi,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,861.4370747424423,738.375090046808,majority,49.225066526831036,5.714296257976667
+43,Bunyoro,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,1353.564335850306,861.3432085758402,majority,0.0,0.0
+44,Tooro,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,492.33273824371696,246.16671396167428,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,5,85,2020,2050,historical simulation endpoint contrast,6057.273800462671,2717.8321131691955,majority,1486.9330682471975,24.547892620168852
+UGA,Uganda,National,Zhang,5,85,2020,2050,historical simulation endpoint contrast,153952.58710087507,109978.76838816503,majority,10775.167817347963,6.999017048208291
+11,Buganda,Central,Zhang,5,85,2020,2100,historical simulation endpoint contrast,237581.2935312087,200310.23820143432,dominant,28171.40655749541,11.857586150314823
+12,Kampala,Central,Zhang,5,85,2020,2100,historical simulation endpoint contrast,4772.14892153934,1502.9095294629506,dominant,1430.2969532919476,29.971758568476954
+21,Busoga,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,24974.67261285699,15806.064967018352,dominant,1245.6241418197758,4.9875494310925506
+22,Bugisu,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,11796.204712547831,11273.164091934277,dominant,700.2645157577741,5.936354385346419
+23,Bukedi,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,23826.614334086407,23563.229901210314,dominant,542.7334586059428,2.2778454840287865
+24,Teso,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,6563.353073642156,6347.988938171905,dominant,50.44425448765975,0.7685744454345965
+25,Sebei,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,7253.0355605775685,6023.996344983957,dominant,325.66967415632075,4.490115503175436
+32,Lango,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,7379.882161509445,7256.882573134068,dominant,551.0261451103503,7.466598152261636
+33,Madi,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,491.5329698180735,491.5329698180735,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,8112.482401544627,7743.804998424788,dominant,24.58386947761536,0.30303756927638525
+35,Karamoja,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,245.7584384335637,0.0,dominant,0.0,0.0
+41,Ankole,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,57235.23264888165,51203.93737601783,dominant,8309.536589102434,14.518219293487572
+42,Kigezi,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,10584.279636619081,10461.217651923447,dominant,4018.043216402467,37.96236828910865
+43,Bunyoro,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,4675.631028102056,3814.289483730856,dominant,39.377175199147224,0.8421788409409908
+44,Tooro,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,14769.998747143898,14400.750562783787,dominant,857.8869174819513,5.808307313823182
+45,Rwenzori,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,8974.509192007728,5142.70701489052,dominant,2443.344281974253,27.225380571788588
+UGA,Uganda,National,Zhang,5,85,2020,2100,historical simulation endpoint contrast,429236.6299705191,365342.71460493945,dominant,48710.23775036305,11.348108327499583
+11,Buganda,Central,Zhang,5,85,2020,2100,historical simulation endpoint contrast,237581.2935312087,200310.23820143432,majority,14709.171545806053,6.191216205274955
+12,Kampala,Central,Zhang,5,85,2020,2100,historical simulation endpoint contrast,4772.14892153934,1502.9095294629506,majority,737.3047598475896,15.450162431430556
+21,Busoga,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,24974.67261285699,15806.064967018352,majority,544.038054699667,2.1783591045737896
+22,Bugisu,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,11796.204712547831,11273.164091934277,majority,43.07446252867774,0.36515526458148595
+23,Bukedi,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,23826.614334086407,23563.229901210314,majority,57.841840368918355,0.2427614748695944
+24,Teso,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,6563.353073642156,6347.988938171905,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,7253.0355605775685,6023.996344983957,majority,34.41061801713467,0.4744305708931958
+32,Lango,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,7379.882161509445,7256.882573134068,majority,19.679307775944473,0.26666154479517273
+33,Madi,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,491.5329698180735,491.5329698180735,majority,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,8112.482401544627,7743.804998424788,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2020,2100,historical simulation endpoint contrast,245.7584384335637,0.0,majority,0.0,0.0
+41,Ankole,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,57235.23264888165,51203.93737601783,majority,1347.8281049253646,2.3548923321301474
+42,Kigezi,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,10584.279636619081,10461.217651923447,majority,49.225066526831036,0.46507715420257845
+43,Bunyoro,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,4675.631028102056,3814.289483730856,majority,0.0,0.0
+44,Tooro,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,14769.998747143898,14400.750562783787,majority,34.46317647509897,0.23333229111995135
+45,Rwenzori,Western,Zhang,5,85,2020,2100,historical simulation endpoint contrast,8974.509192007728,5142.70701489052,majority,1643.2576601714832,18.310278868897814
+UGA,Uganda,National,Zhang,5,85,2020,2100,historical simulation endpoint contrast,429236.6299705191,365342.71460493945,majority,19220.29459714276,4.477785271602485
+11,Buganda,Central,Zhang,5,85,2030,2050,future endpoint contrast,61322.85514640651,53789.8209710835,dominant,8781.166051194985,14.319564916261987
+12,Kampala,Central,Zhang,5,85,2030,2050,future endpoint contrast,38.157597459567214,0.0,dominant,38.157597459567214,100.0
+21,Busoga,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,7568.50929897609,369.25445717349646,dominant,317.55911334263556,4.195794717271428
+22,Bugisu,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+23,Bukedi,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,356.9508032814104,356.9508032814104,dominant,0.0,0.0
+24,Teso,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+25,Sebei,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,5,85,2030,2050,future endpoint contrast,368.7514148262501,0.0,dominant,82.33969311242939,22.329322628152237
+32,Lango,Northern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+33,Madi,Northern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+34,West Nile,Northern,Zhang,5,85,2030,2050,future endpoint contrast,122.92817523967028,122.92817523967028,dominant,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+41,Ankole,Western,Zhang,5,85,2030,2050,future endpoint contrast,4308.119214191954,1477.0599651862287,dominant,1868.492946879877,43.37143087230789
+42,Kigezi,Western,Zhang,5,85,2030,2050,future endpoint contrast,738.375090046808,738.375090046808,dominant,471.329692150416,63.833368501168806
+43,Bunyoro,Western,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,dominant,0.0,
+44,Tooro,Western,Zhang,5,85,2030,2050,future endpoint contrast,123.08313073661327,0.0,dominant,0.0,0.0
+45,Rwenzori,Western,Zhang,5,85,2030,2050,future endpoint contrast,4564.1895624004865,2225.472305735462,dominant,1838.9711778759324,40.29129712370547
+UGA,Uganda,National,Zhang,5,85,2030,2050,future endpoint contrast,79511.91943356536,59079.86176774658,dominant,13398.016272015842,16.850324287807307
+11,Buganda,Central,Zhang,5,85,2030,2050,future endpoint contrast,61322.85514640651,53789.8209710835,majority,5269.440479347948,8.592947061527573
+12,Kampala,Central,Zhang,5,85,2030,2050,future endpoint contrast,38.157597459567214,0.0,majority,38.157597459567214,100.0
+21,Busoga,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,7568.50929897609,369.25445717349646,majority,76.31309944523963,1.0082976241512143
+22,Bugisu,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+23,Bukedi,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,356.9508032814104,356.9508032814104,majority,0.0,0.0
+24,Teso,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+25,Sebei,Eastern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,5,85,2030,2050,future endpoint contrast,368.7514148262501,0.0,majority,34.41061801713467,9.331657217735263
+32,Lango,Northern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+33,Madi,Northern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+34,West Nile,Northern,Zhang,5,85,2030,2050,future endpoint contrast,122.92817523967028,122.92817523967028,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+41,Ankole,Western,Zhang,5,85,2030,2050,future endpoint contrast,4308.119214191954,1477.0599651862287,majority,1006.876187955606,23.371595304018516
+42,Kigezi,Western,Zhang,5,85,2030,2050,future endpoint contrast,738.375090046808,738.375090046808,majority,44.30258713900567,6.000011069739253
+43,Bunyoro,Western,Zhang,5,85,2030,2050,future endpoint contrast,0.0,0.0,majority,0.0,
+44,Tooro,Western,Zhang,5,85,2030,2050,future endpoint contrast,123.08313073661327,0.0,majority,0.0,0.0
+45,Rwenzori,Western,Zhang,5,85,2030,2050,future endpoint contrast,4564.1895624004865,2225.472305735462,majority,1466.0076539019378,32.11978016817748
+UGA,Uganda,National,Zhang,5,85,2030,2050,future endpoint contrast,79511.91943356536,59079.86176774658,majority,7935.508223266439,9.980275007568896
+11,Buganda,Central,Zhang,5,85,2050,2100,future endpoint contrast,144638.60443719183,130255.82878570237,dominant,14219.296204705475,9.830913579424152
+12,Kampala,Central,Zhang,5,85,2050,2100,future endpoint contrast,583.4381300582673,583.4381300582673,dominant,113.24175952965828,19.409386136341304
+21,Busoga,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,8373.404310479353,7634.893297908364,dominant,887.4472561082498,10.598404462538678
+22,Bugisu,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,4503.160108321382,4503.160108321382,dominant,223.98749759218893,4.974006968534892
+23,Bukedi,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,16254.843231116589,15885.611062344666,dominant,392.5906542960132,2.415222642962673
+24,Teso,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,2644.3962893230264,2521.331622653559,dominant,15.993455453329146,0.604805547409973
+25,Sebei,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,0.0,0.0,dominant,0.0,
+31,Acholi,Northern,Zhang,5,85,2050,2100,future endpoint contrast,6515.714024467925,5901.247176135942,dominant,216.2933301018219,3.3195645065083177
+32,Lango,Northern,Zhang,5,85,2050,2100,future endpoint contrast,6026.8981601010155,6026.8981601010155,dominant,487.0667517284444,8.081549393897188
+33,Madi,Northern,Zhang,5,85,2050,2100,future endpoint contrast,368.6500337597013,368.6500337597013,dominant,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2050,2100,future endpoint contrast,6022.986530950153,6022.986530950153,dominant,24.58386947761536,0.40816743240727693
+35,Karamoja,Northern,Zhang,5,85,2050,2100,future endpoint contrast,245.7584384335637,0.0,dominant,0.0,0.0
+41,Ankole,Western,Zhang,5,85,2050,2100,future endpoint contrast,51203.94546980385,48249.87730937346,dominant,6224.417602441242,12.156128878998054
+42,Kigezi,Western,Zhang,5,85,2050,2100,future endpoint contrast,9722.842561876638,9722.842561876638,dominant,3433.496498332068,35.313710743346206
+43,Bunyoro,Western,Zhang,5,85,2050,2100,future endpoint contrast,3322.06669225175,2952.9462751550163,dominant,0.0,0.0
+44,Tooro,Western,Zhang,5,85,2050,2100,future endpoint contrast,14277.666008900183,14154.583848822112,dominant,774.1905498710593,5.42238871107124
+45,Rwenzori,Western,Zhang,5,85,2050,2100,future endpoint contrast,2917.2353915450562,2424.874901721323,dominant,546.5206254287039,18.734197007641882
+UGA,Uganda,National,Zhang,5,85,2050,2100,future endpoint contrast,277621.60981858027,257209.16980488398,dominant,27559.126055065866,9.926866310254148
+11,Buganda,Central,Zhang,5,85,2050,2100,future endpoint contrast,144638.60443719183,130255.82878570237,majority,7286.9044536664205,5.038007993799955
+12,Kampala,Central,Zhang,5,85,2050,2100,future endpoint contrast,583.4381300582673,583.4381300582673,majority,97.24020577838905,16.666755353935777
+21,Busoga,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,8373.404310479353,7634.893297908364,majority,440.64642127007767,5.262452461761661
+22,Bugisu,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,4503.160108321382,4503.160108321382,majority,43.07446252867774,0.9565385527616599
+23,Bukedi,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,16254.843231116589,15885.611062344666,majority,38.151085601663524,0.23470595845939035
+24,Teso,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,2644.3962893230264,2521.331622653559,majority,0.0,0.0
+25,Sebei,Eastern,Zhang,5,85,2050,2100,future endpoint contrast,0.0,0.0,majority,0.0,
+31,Acholi,Northern,Zhang,5,85,2050,2100,future endpoint contrast,6515.714024467925,5901.247176135942,majority,0.0,0.0
+32,Lango,Northern,Zhang,5,85,2050,2100,future endpoint contrast,6026.8981601010155,6026.8981601010155,majority,19.679307775944473,0.32652464423946115
+33,Madi,Northern,Zhang,5,85,2050,2100,future endpoint contrast,368.6500337597013,368.6500337597013,majority,0.0,0.0
+34,West Nile,Northern,Zhang,5,85,2050,2100,future endpoint contrast,6022.986530950153,6022.986530950153,majority,0.0,0.0
+35,Karamoja,Northern,Zhang,5,85,2050,2100,future endpoint contrast,245.7584384335637,0.0,majority,0.0,0.0
+41,Ankole,Western,Zhang,5,85,2050,2100,future endpoint contrast,51203.94546980385,48249.87730937346,majority,340.95191696975877,0.6658704008870292
+42,Kigezi,Western,Zhang,5,85,2050,2100,future endpoint contrast,9722.842561876638,9722.842561876638,majority,0.0,0.0
+43,Bunyoro,Western,Zhang,5,85,2050,2100,future endpoint contrast,3322.06669225175,2952.9462751550163,majority,0.0,0.0
+44,Tooro,Western,Zhang,5,85,2050,2100,future endpoint contrast,14277.666008900183,14154.583848822112,majority,34.46317647509897,0.24137822283849378
+45,Rwenzori,Western,Zhang,5,85,2050,2100,future endpoint contrast,2917.2353915450562,2424.874901721323,majority,156.32459192428578,5.358655402898138
+UGA,Uganda,National,Zhang,5,85,2050,2100,future endpoint contrast,277621.60981858027,257209.16980488398,majority,8457.435621990317,3.046389518278879

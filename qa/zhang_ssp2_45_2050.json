@@ -1,0 +1,28 @@
+{
+  "file": "ssp2_45_2050.tif",
+  "published_file_id": 41355624,
+  "original_bytes": 94973132,
+  "original_md5": "f8ea6c7c70fa467b9519c712ba703220",
+  "original_sha256": "3c21bda20fef745b87688d6c85577e256dde193013f01ccbc5900f94c1d0c95e",
+  "regional_sha256": "2418151cb2da13bb3928c4240c82734403da929f8d26e013834b8495709ecb00",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

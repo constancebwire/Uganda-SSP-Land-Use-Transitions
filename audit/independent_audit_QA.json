@@ -1,0 +1,320 @@
+{
+  "manifest_verified_files": 43,
+  "all_manifest_hashes_match": true,
+  "independent_reference_method": "region-specific binary 10x10 masks averaged directly per cell, source code comparisons via sparse region-cell dot products, explicit changed-class pairs; exact planar cell intersection fractions weighted by WGS84 geodesic full cell area as independent alternate",
+  "comparisons": {
+    "annual_stocks": {
+      "count": 51786,
+      "max_abs_error_ha": 5.336478352546692e-07,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        22
+      ],
+      "count_over_0_01ha": 0
+    },
+    "annual_flows": {
+      "count": 309960,
+      "max_abs_error_ha": 5.471520125865936e-09,
+      "max_key": [
+        "Uganda",
+        4,
+        2048,
+        2049,
+        33,
+        441
+      ],
+      "count_over_0_01ha": 0
+    },
+    "endpoint_matrices": {
+      "count": 22932,
+      "max_abs_error_ha": 5.494803190231323e-07,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        22,
+        22
+      ],
+      "count_over_0_01ha": 0
+    },
+    "cumulative_flows": {
+      "count": 19656,
+      "max_abs_error_ha": 5.820766091346741e-09,
+      "max_key": [
+        "Uganda",
+        4,
+        2030,
+        2050,
+        33,
+        441
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_crop_gross_gain_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 1.7462298274040222e-10,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "crop_gross_gain_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_crop_gross_loss_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 1.1641532182693481e-09,
+      "max_key": [
+        "Uganda",
+        3,
+        2020,
+        2100,
+        "crop_gross_loss_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_crop_net_ha": {
+      "count": 468,
+      "max_abs_error_ha": 2.849847078323364e-07,
+      "max_key": [
+        "Uganda",
+        3,
+        2050,
+        2100,
+        "crop_net_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_crop_gross_turnover_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 1.1641532182693481e-09,
+      "max_key": [
+        "Uganda",
+        3,
+        2020,
+        2100,
+        "crop_gross_turnover_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_crop_offsetting_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 2.859160304069519e-07,
+      "max_key": [
+        "Uganda",
+        3,
+        2050,
+        2100,
+        "crop_offsetting_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_forest_to_crop_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 1.7462298274040222e-10,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "forest_to_crop_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_concealed_forest_conversion_lower_bound_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 7.898779585957527e-08,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "concealed_forest_conversion_lower_bound_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_unique_forest_to_crop_area_ha": {
+      "count": 468,
+      "max_abs_error_ha": 4.94765117764473e-10,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "unique_forest_to_crop_area_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_unique_crop_gain_area_ha": {
+      "count": 468,
+      "max_abs_error_ha": 9.022187441587448e-10,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "unique_crop_gain_area_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_unique_crop_loss_area_ha": {
+      "count": 468,
+      "max_abs_error_ha": 2.7706846594810486e-08,
+      "max_key": [
+        "Uganda",
+        3,
+        2050,
+        2100,
+        "unique_crop_loss_area_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_forest_net_ha": {
+      "count": 468,
+      "max_abs_error_ha": 2.873130142688751e-07,
+      "max_key": [
+        "Uganda",
+        1,
+        2020,
+        2030,
+        "forest_net_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_crop_start_ha": {
+      "count": 468,
+      "max_abs_error_ha": 5.336478352546692e-07,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "crop_start_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_crop_end_ha": {
+      "count": 468,
+      "max_abs_error_ha": 5.010515451431274e-07,
+      "max_key": [
+        "Uganda",
+        3,
+        2030,
+        2050,
+        "crop_end_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_managed_forest_to_crop_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 1.7462298274040222e-10,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "managed_forest_to_crop_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "period_metrics_unmanaged_forest_to_crop_event_ha": {
+      "count": 468,
+      "max_abs_error_ha": 2.2737367544323206e-13,
+      "max_key": [
+        "Uganda",
+        1,
+        2020,
+        2030,
+        "unmanaged_forest_to_crop_event_ha"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "wetland_unique_crop_gain_wetland_overlap_ha": {
+      "count": 936,
+      "max_abs_error_ha": 7.275957614183426e-12,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "dominant"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "wetland_unique_forest_to_crop_wetland_overlap_ha": {
+      "count": 936,
+      "max_abs_error_ha": 5.4569682106375694e-12,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "dominant"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "wetland_reference_footprint_ha": {
+      "count": 936,
+      "max_abs_error_ha": 6.984919309616089e-10,
+      "max_key": [
+        "Uganda",
+        0,
+        2010,
+        2020,
+        "majority"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "Zhang_projected_new_urban_footprint_ha": {
+      "count": 900,
+      "max_abs_error_ha": 1.8044374883174896e-09,
+      "max_key": [
+        "Uganda",
+        5,
+        2020,
+        2100,
+        "dominant"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "Zhang_cropland_to_urban_endpoint_ha": {
+      "count": 900,
+      "max_abs_error_ha": 3.4924596548080444e-09,
+      "max_key": [
+        "Uganda",
+        5,
+        2020,
+        2100,
+        "dominant"
+      ],
+      "count_over_0_01ha": 0
+    },
+    "Zhang_urban_gain_wetland_footprint_overlap_ha": {
+      "count": 900,
+      "max_abs_error_ha": 5.093170329928398e-11,
+      "max_key": [
+        "Uganda",
+        5,
+        2020,
+        2100,
+        "dominant"
+      ],
+      "count_over_0_01ha": 0
+    }
+  },
+  "mismatches_above_0_01ha": [],
+  "all_recalculated_values_within_0_01ha": true,
+  "max_boundary_relative_area_difference_pct": 0.020005957739938973,
+  "max_exact_sensitivity_by_indicator_ha": {
+    "forest_to_crop_event_ha": 4.829129417962804,
+    "crop_net_ha": 49.970624883659184,
+    "concealed_forest_conversion_lower_bound_event_ha": 4.829129417962804,
+    "crop_gross_turnover_event_ha": 48.55165150971152,
+    "forest_net_ha": 23.01460339949699
+  },
+  "exact_sensitivity_sign_changes": []
+}

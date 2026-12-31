@@ -1,0 +1,6 @@
+{
+  "comparisons": 96193,
+  "max_absolute_residual": 4.7497451305389404e-08,
+  "all_pass": true,
+  "scope": "Arithmetic consistency of released tables; not a new spatial or predictive validation."
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "file": "GLWD_main_class.tif",
+    "source_url": "https://ihp-wins.unesco.org/dataset/031e81aa-6d82-4f2b-b1cb-2d96216b8875/resource/5704b709-d032-49e0-a611-7bbaf93c7cea/download/glwd_v2_0_main_class_cog.tif",
+    "source_geotransform": [
+      -180.0,
+      0.00416666666666667,
+      0.0,
+      84.00000000000011,
+      0.0,
+      -0.00416666666666667
+    ],
+    "regional_geotransform": [
+      29.350000000000165,
+      0.00416666666666667,
+      0.0,
+      4.4500000000000455,
+      0.0,
+      -0.00416666666666667
+    ],
+    "dimensions": [
+      1464,
+      1416
+    ],
+    "exact_pixel_match": true,
+    "sha256": "f9797383970815adc01aed750260b2e279583fc80af0beec0ce8f220472d642a"
+  },
+  {
+    "file": "GLWD_main_class_50pct.tif",
+    "source_url": "https://ihp-wins.unesco.org/dataset/031e81aa-6d82-4f2b-b1cb-2d96216b8875/resource/6083fc46-5765-45ba-83ae-31f9af56c089/download/glwd_v2_0_main_class_50pct_cog.tif",
+    "source_geotransform": [
+      -180.0,
+      0.00416666666666667,
+      0.0,
+      84.00000000000011,
+      0.0,
+      -0.00416666666666667
+    ],
+    "regional_geotransform": [
+      29.350000000000165,
+      0.00416666666666667,
+      0.0,
+      4.4500000000000455,
+      0.0,
+      -0.00416666666666667
+    ],
+    "dimensions": [
+      1464,
+      1416
+    ],
+    "exact_pixel_match": true,
+    "sha256": "1e4c3d51df8ea40881b1bf01c850545cf86768abd8b7eca6e509ca1c6023d0fa"
+  }
+]

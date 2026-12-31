@@ -1,0 +1,28 @@
+{
+  "regional_values": 425,
+  "max_national_residual_ha": 2.3283064365386963e-10,
+  "gis_values_reopened": 425,
+  "green_cells_one_row_north_south": [
+    [
+      31,
+      0
+    ],
+    [
+      32,
+      0
+    ],
+    [
+      32,
+      0
+    ],
+    [
+      29,
+      0
+    ],
+    [
+      31,
+      0
+    ]
+  ],
+  "green_cells_match_primary_rasters": true
+}

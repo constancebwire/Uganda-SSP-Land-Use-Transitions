@@ -1,0 +1,28 @@
+{
+  "file": "ssp2_45_2100.tif",
+  "published_file_id": 41355630,
+  "original_bytes": 93640118,
+  "original_md5": "b7cff1a4002cfacea08d673b5e9529a6",
+  "original_sha256": "421a69e01720223e481c2c92f1b40fd99dbe7c2658e8f68b5a7a2573f178657d",
+  "regional_sha256": "d81a1113ea9ac85ea35de50a085a175cec842dc95acf4bbff60c4504e060d6ac",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

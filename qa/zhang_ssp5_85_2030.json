@@ -1,0 +1,28 @@
+{
+  "file": "ssp5_85_2030.tif",
+  "published_file_id": 41355657,
+  "original_bytes": 95736824,
+  "original_md5": "002c2873499c619f81671cea8aa7c867",
+  "original_sha256": "3b8f83bcb46aef272e74318980c9f3a52848284f2175447f277307d757dd2d49",
+  "regional_sha256": "41decae8b4ed02a3ba6119ddf5c0d9cfcae6d1b2d2c24d2136ac57f232f57a98",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

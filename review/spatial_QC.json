@@ -1,0 +1,14 @@
+{
+  "overlap_ha": {
+    "comparisons": 3240,
+    "max_abs_ha": 3.073364496231079e-08
+  },
+  "allocation_ha": {
+    "comparisons": 3240,
+    "max_abs_ha": 2.8568319976329803e-07
+  },
+  "paired_ha": {
+    "comparisons": 4860,
+    "max_abs_ha": 1.8738210201263428e-06
+  }
+}

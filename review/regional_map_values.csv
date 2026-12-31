@@ -1,0 +1,426 @@
+figure,panel,transition,origin_codes,to_code,subregion,scenario,forcing_pair,start,end,endpoint_ha,fixed_land_ha,pct_land
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Buganda,1,SSP1–2.6,2020,2050,364702.0086816908,3946761.5780705507,9.240538134051215
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kampala,1,SSP1–2.6,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Busoga,1,SSP1–2.6,2020,2050,165641.4670263014,920118.6807477695,18.002184988971916
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bugisu,1,SSP1–2.6,2020,2050,5811.26850847995,247674.4036662952,2.3463339055051398
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bukedi,1,SSP1–2.6,2020,2050,4546.789918339955,448113.54248218547,1.0146513076026284
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Teso,1,SSP1–2.6,2020,2050,113080.53512968966,1170478.692593436,9.66105029038474
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Sebei,1,SSP1–2.6,2020,2050,219.03882712925864,172759.02953201134,0.12678864179928256
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Acholi,1,SSP1–2.6,2020,2050,215993.6162040274,2846642.9415546264,7.587660997134669
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Lango,1,SSP1–2.6,2020,2050,25724.899585037045,1257434.3218447932,2.0458245125117798
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Madi,1,SSP1–2.6,2020,2050,2443.640589043171,434476.88140621583,0.562432822923547
+Fig. 3,a,Grass/shrubland → managed forest,55,441,West Nile,1,SSP1–2.6,2020,2050,60143.943738817885,1081830.9898834107,5.559458390566129
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Karamoja,1,SSP1–2.6,2020,2050,71680.64124285497,2772459.9042967707,2.585452764592339
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Ankole,1,SSP1–2.6,2020,2050,10830.900433839783,1587957.8521748858,0.68206472980411
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kigezi,1,SSP1–2.6,2020,2050,3255.3462910012,506407.6178070326,0.642831224596952
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bunyoro,1,SSP1–2.6,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Tooro,1,SSP1–2.6,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Rwenzori,1,SSP1–2.6,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Buganda,2,SSP2–4.5,2020,2050,618822.1690227586,3946761.5780705507,15.679238707023229
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kampala,2,SSP2–4.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Busoga,2,SSP2–4.5,2020,2050,166394.70801997348,920118.6807477695,18.084048449570275
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bugisu,2,SSP2–4.5,2020,2050,5637.722979169457,247674.4036662952,2.2762638753601117
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bukedi,2,SSP2–4.5,2020,2050,4671.091842863113,448113.54248218547,1.042390242657933
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Teso,2,SSP2–4.5,2020,2050,112758.55081645123,1170478.692593436,9.633541518522776
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Sebei,2,SSP2–4.5,2020,2050,273.1952430512339,172759.02953201134,0.15813659279708575
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Acholi,2,SSP2–4.5,2020,2050,299373.5518976336,2846642.9415546264,10.516722962597404
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Lango,2,SSP2–4.5,2020,2050,28379.008577526754,1257434.3218447932,2.2568978820215166
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Madi,2,SSP2–4.5,2020,2050,51283.40181947803,434476.88140621583,11.803482305777834
+Fig. 3,a,Grass/shrubland → managed forest,55,441,West Nile,2,SSP2–4.5,2020,2050,74529.84406889608,1081830.9898834107,6.889231753004985
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Karamoja,2,SSP2–4.5,2020,2050,71806.78373532336,2772459.9042967707,2.590002604691844
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Ankole,2,SSP2–4.5,2020,2050,10954.00509040345,1587957.8521748858,0.6898171179669986
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kigezi,2,SSP2–4.5,2020,2050,2379.044082523811,506407.6178070326,0.4697883678816122
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bunyoro,2,SSP2–4.5,2020,2050,11442.92807153345,1655062.8955904832,0.6913893183165655
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Tooro,2,SSP2–4.5,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Rwenzori,2,SSP2–4.5,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Buganda,3,SSP3–7.0,2020,2050,637528.3030660489,3946761.5780705507,16.153200299920744
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kampala,3,SSP3–7.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Busoga,3,SSP3–7.0,2020,2050,166544.75249247078,920118.6807477695,18.100355527737122
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bugisu,3,SSP3–7.0,2020,2050,5790.296924516078,247674.4036662952,2.3378665048963443
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bukedi,3,SSP3–7.0,2020,2050,4892.652198492349,448113.54248218547,1.0918331482219943
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Teso,3,SSP3–7.0,2020,2050,112629.24647303215,1170478.692593436,9.622494385051889
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Sebei,3,SSP3–7.0,2020,2050,239.9666560864676,172759.02953201134,0.13890252610038137
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Acholi,3,SSP3–7.0,2020,2050,299423.98779703735,2846642.9415546264,10.518494730270389
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Lango,3,SSP3–7.0,2020,2050,28733.19430422571,1257434.3218447932,2.285065216135582
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Madi,3,SSP3–7.0,2020,2050,49945.86428342736,434476.88140621583,11.495632200676354
+Fig. 3,a,Grass/shrubland → managed forest,55,441,West Nile,3,SSP3–7.0,2020,2050,74836.30577834125,1081830.9898834107,6.917559810928173
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Karamoja,3,SSP3–7.0,2020,2050,72077.00579988942,2772459.9042967707,2.59974925834578
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Ankole,3,SSP3–7.0,2020,2050,13872.483462115628,1587957.8521748858,0.8736052687491492
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kigezi,3,SSP3–7.0,2020,2050,3167.9825899248503,506407.6178070326,0.6255795684203185
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bunyoro,3,SSP3–7.0,2020,2050,11811.916041390066,1655062.8955904832,0.7136838166609907
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Tooro,3,SSP3–7.0,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Rwenzori,3,SSP3–7.0,2020,2050,2230.3910945397843,505718.78161961323,0.44103386617296303
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Buganda,4,SSP4–6.0,2020,2050,542619.2079413754,3946761.5780705507,13.74846686854201
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kampala,4,SSP4–6.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Busoga,4,SSP4–6.0,2020,2050,165161.36726738693,920118.6807477695,17.950006963575856
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bugisu,4,SSP4–6.0,2020,2050,5476.512677084573,247674.4036662952,2.211174265897645
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bukedi,4,SSP4–6.0,2020,2050,4689.553922221974,448113.54248218547,1.0465101983407263
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Teso,4,SSP4–6.0,2020,2050,113143.56294041629,1170478.692593436,9.666435079627421
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Sebei,4,SSP4–6.0,2020,2050,465.16806912957617,172759.02953201134,0.26925832495683416
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Acholi,4,SSP4–6.0,2020,2050,301135.54854815104,2846642.9415546264,10.578620316311712
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Lango,4,SSP4–6.0,2020,2050,27890.61966340388,1257434.3218447932,2.2180577688133485
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Madi,4,SSP4–6.0,2020,2050,50651.37631251774,434476.88140621583,11.658014149931502
+Fig. 3,a,Grass/shrubland → managed forest,55,441,West Nile,4,SSP4–6.0,2020,2050,74244.82654444664,1081830.9898834107,6.862885907201459
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Karamoja,4,SSP4–6.0,2020,2050,72305.3016376826,2772459.9042967707,2.6079836727529773
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Ankole,4,SSP4–6.0,2020,2050,13632.41173594063,1587957.8521748858,0.8584870006007727
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kigezi,4,SSP4–6.0,2020,2050,2900.9024857260374,506407.6178070326,0.5728394249455052
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bunyoro,4,SSP4–6.0,2020,2050,11442.907183644787,1655062.8955904832,0.6913880562564516
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Tooro,4,SSP4–6.0,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Rwenzori,4,SSP4–6.0,2020,2050,1661.7200694171859,505718.78161961323,0.32858579309539715
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Buganda,5,SSP5–8.5,2020,2050,637358.2325270647,3946761.5780705507,16.14889118381074
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kampala,5,SSP5–8.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Busoga,5,SSP5–8.5,2020,2050,165312.87987471084,920118.6807477695,17.966473601031883
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bugisu,5,SSP5–8.5,2020,2050,5365.745916298481,247674.4036662952,2.1664515334931553
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bukedi,5,SSP5–8.5,2020,2050,4940.636575462016,448113.54248218547,1.1025412327632182
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Teso,5,SSP5–8.5,2020,2050,113169.39426013529,1170478.692593436,9.668641981801928
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Sebei,5,SSP5–8.5,2020,2050,664.5187848519024,172759.02953201134,0.38465068173398753
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Acholi,5,SSP5–8.5,2020,2050,299493.9745035335,2846642.9415546264,10.520953300169497
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Lango,5,SSP5–8.5,2020,2050,27792.133433019335,1257434.3218447932,2.210225452749313
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Madi,5,SSP5–8.5,2020,2050,100576.95298137779,434476.88140621583,23.14897691583801
+Fig. 3,a,Grass/shrubland → managed forest,55,441,West Nile,5,SSP5–8.5,2020,2050,78712.96106578427,1081830.9898834107,7.275901855452227
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Karamoja,5,SSP5–8.5,2020,2050,70046.4627428301,2772459.9042967707,2.5265094955664384
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Ankole,5,SSP5–8.5,2020,2050,11323.251530874863,1587957.8521748858,0.7130700298730476
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Kigezi,5,SSP5–8.5,2020,2050,3729.22580238052,506407.6178070326,0.7364079194799055
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Bunyoro,5,SSP5–8.5,2020,2050,10950.88345982747,1655062.8955904832,0.6616596558960667
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Tooro,5,SSP5–8.5,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,a,Grass/shrubland → managed forest,55,441,Rwenzori,5,SSP5–8.5,2020,2050,32.00358130778956,505718.78161961323,0.006328335523805345
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Buganda,1,SSP1–2.6,2020,2050,8335.1646456657,3946761.5780705507,0.2111899713420364
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kampala,1,SSP1–2.6,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Busoga,1,SSP1–2.6,2020,2050,3236.673084652054,920118.6807477695,0.35176691359223883
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bugisu,1,SSP1–2.6,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bukedi,1,SSP1–2.6,2020,2050,2826.801517537082,448113.54248218547,0.6308226039942678
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Teso,1,SSP1–2.6,2020,2050,14894.698526067832,1170478.692593436,1.2725305142518715
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Sebei,1,SSP1–2.6,2020,2050,1380.5871440759408,172759.02953201134,0.79914036783827
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Acholi,1,SSP1–2.6,2020,2050,1552.8249076564848,2846642.9415546264,0.054549338977105656
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Lango,1,SSP1–2.6,2020,2050,4282.347039895632,1257434.3218447932,0.3405622834927046
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Madi,1,SSP1–2.6,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,West Nile,1,SSP1–2.6,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Karamoja,1,SSP1–2.6,2020,2050,240150.14161534264,2772459.9042967707,8.661987906232905
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Ankole,1,SSP1–2.6,2020,2050,66770.60989453044,1587957.8521748858,4.2048099578386555
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kigezi,1,SSP1–2.6,2020,2050,3219.3971576802373,506407.6178070326,0.6357323714089533
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bunyoro,1,SSP1–2.6,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Tooro,1,SSP1–2.6,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Rwenzori,1,SSP1–2.6,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Buganda,2,SSP2–4.5,2020,2050,28981.44872266233,3946761.5780705507,0.7343095889980378
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kampala,2,SSP2–4.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Busoga,2,SSP2–4.5,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bugisu,2,SSP2–4.5,2020,2050,4825.440362817178,247674.4036662952,1.9482999823101415
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bukedi,2,SSP2–4.5,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Teso,2,SSP2–4.5,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Sebei,2,SSP2–4.5,2020,2050,23375.19883672114,172759.02953201134,13.530522196172582
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Acholi,2,SSP2–4.5,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Lango,2,SSP2–4.5,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Madi,2,SSP2–4.5,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,West Nile,2,SSP2–4.5,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Karamoja,2,SSP2–4.5,2020,2050,6996.711741397466,2772459.9042967707,0.25236475847870443
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Ankole,2,SSP2–4.5,2020,2050,80538.64505634429,1587957.8521748858,5.071837703125282
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kigezi,2,SSP2–4.5,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bunyoro,2,SSP2–4.5,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Tooro,2,SSP2–4.5,2020,2050,12338.362567553579,822924.4319149113,1.499331176599377
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Rwenzori,2,SSP2–4.5,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Buganda,3,SSP3–7.0,2020,2050,64807.44232439092,3946761.5780705507,1.6420409756819732
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kampala,3,SSP3–7.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Busoga,3,SSP3–7.0,2020,2050,10457.69690646252,920118.6807477695,1.136559568376948
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bugisu,3,SSP3–7.0,2020,2050,12634.662763821698,247674.4036662952,5.101319545658439
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bukedi,3,SSP3–7.0,2020,2050,3155.656794589905,448113.54248218547,0.7042092004428446
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Teso,3,SSP3–7.0,2020,2050,41938.77525274033,1170478.692593436,3.5830447421316447
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Sebei,3,SSP3–7.0,2020,2050,24403.916215511857,172759.02953201134,14.12598593637616
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Acholi,3,SSP3–7.0,2020,2050,152666.23236673878,2846642.9415546264,5.363027098978692
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Lango,3,SSP3–7.0,2020,2050,5292.350272461037,1257434.3218447932,0.4208848271849764
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Madi,3,SSP3–7.0,2020,2050,234.794891025519,434476.88140621583,0.05404082497222599
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,West Nile,3,SSP3–7.0,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Karamoja,3,SSP3–7.0,2020,2050,43081.42694645613,2772459.9042967707,1.5539062216801887
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Ankole,3,SSP3–7.0,2020,2050,75418.36414103868,1587957.8521748858,4.749393319082417
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kigezi,3,SSP3–7.0,2020,2050,3223.084353024635,506407.6178070326,0.6364604795998146
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bunyoro,3,SSP3–7.0,2020,2050,3014.0949585186604,1655062.8955904832,0.18211362036747913
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Tooro,3,SSP3–7.0,2020,2050,41322.29536303235,822924.4319149113,5.021396103999133
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Rwenzori,3,SSP3–7.0,2020,2050,28547.423918631248,505718.78161961323,5.644920646847516
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Buganda,4,SSP4–6.0,2020,2050,108958.96178718272,3946761.5780705507,2.76071811361986
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kampala,4,SSP4–6.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Busoga,4,SSP4–6.0,2020,2050,3074.223593032169,920118.6807477695,0.33411163770023494
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bugisu,4,SSP4–6.0,2020,2050,4825.440362817178,247674.4036662952,1.9482999823101415
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bukedi,4,SSP4–6.0,2020,2050,2746.8121158270087,448113.54248218547,0.6129723508492733
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Teso,4,SSP4–6.0,2020,2050,12366.424500764922,1170478.692593436,1.0565270926346013
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Sebei,4,SSP4–6.0,2020,2050,24780.398835296884,172759.02953201134,14.34390949198126
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Acholi,4,SSP4–6.0,2020,2050,757.3483490454474,2846642.9415546264,0.026604964675753805
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Lango,4,SSP4–6.0,2020,2050,3909.5825165849446,1257434.3218447932,0.3109174331148494
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Madi,4,SSP4–6.0,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,West Nile,4,SSP4–6.0,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Karamoja,4,SSP4–6.0,2020,2050,206828.08221844953,2772459.9042967707,7.460092818579863
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Ankole,4,SSP4–6.0,2020,2050,378452.2806618677,1587957.8521748858,23.832640151219064
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kigezi,4,SSP4–6.0,2020,2050,7402.752430810105,506407.6178070326,1.4618169574279458
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bunyoro,4,SSP4–6.0,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Tooro,4,SSP4–6.0,2020,2050,27097.882895599618,822924.4319149113,3.292876216172603
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Rwenzori,4,SSP4–6.0,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Buganda,5,SSP5–8.5,2020,2050,84653.70716875867,3946761.5780705507,2.1448903232240153
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kampala,5,SSP5–8.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Busoga,5,SSP5–8.5,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bugisu,5,SSP5–8.5,2020,2050,4825.440362817178,247674.4036662952,1.9482999823101415
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bukedi,5,SSP5–8.5,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Teso,5,SSP5–8.5,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Sebei,5,SSP5–8.5,2020,2050,23375.19883672114,172759.02953201134,13.530522196172582
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Acholi,5,SSP5–8.5,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Lango,5,SSP5–8.5,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Madi,5,SSP5–8.5,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,West Nile,5,SSP5–8.5,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Karamoja,5,SSP5–8.5,2020,2050,6996.711741397466,2772459.9042967707,0.25236475847870443
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Ankole,5,SSP5–8.5,2020,2050,234090.23428862865,1587957.8521748858,14.741589895979665
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Kigezi,5,SSP5–8.5,2020,2050,2572.5101208302735,506407.6178070326,0.5079919871605353
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Bunyoro,5,SSP5–8.5,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Tooro,5,SSP5–8.5,2020,2050,26600.61348095993,822924.4319149113,3.2324491106748887
+Fig. 3,b,Pasture/rangeland → managed forest,33,441,Rwenzori,5,SSP5–8.5,2020,2050,3685.3307674463063,505718.78161961323,0.7287312438038546
+Fig. 3,c,Cropland → managed forest,22,441,Buganda,1,SSP1–2.6,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kampala,1,SSP1–2.6,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Busoga,1,SSP1–2.6,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bugisu,1,SSP1–2.6,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bukedi,1,SSP1–2.6,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Teso,1,SSP1–2.6,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Sebei,1,SSP1–2.6,2020,2050,0.0,172759.02953201134,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Acholi,1,SSP1–2.6,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Lango,1,SSP1–2.6,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Madi,1,SSP1–2.6,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,c,Cropland → managed forest,22,441,West Nile,1,SSP1–2.6,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Karamoja,1,SSP1–2.6,2020,2050,0.0,2772459.9042967707,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Ankole,1,SSP1–2.6,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kigezi,1,SSP1–2.6,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bunyoro,1,SSP1–2.6,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Tooro,1,SSP1–2.6,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Rwenzori,1,SSP1–2.6,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Buganda,2,SSP2–4.5,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kampala,2,SSP2–4.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Busoga,2,SSP2–4.5,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bugisu,2,SSP2–4.5,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bukedi,2,SSP2–4.5,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Teso,2,SSP2–4.5,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Sebei,2,SSP2–4.5,2020,2050,56161.80917091142,172759.02953201134,32.50875472214026
+Fig. 3,c,Cropland → managed forest,22,441,Acholi,2,SSP2–4.5,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Lango,2,SSP2–4.5,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Madi,2,SSP2–4.5,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,c,Cropland → managed forest,22,441,West Nile,2,SSP2–4.5,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Karamoja,2,SSP2–4.5,2020,2050,5633.33215577881,2772459.9042967707,0.2031889495335261
+Fig. 3,c,Cropland → managed forest,22,441,Ankole,2,SSP2–4.5,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kigezi,2,SSP2–4.5,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bunyoro,2,SSP2–4.5,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Tooro,2,SSP2–4.5,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Rwenzori,2,SSP2–4.5,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Buganda,3,SSP3–7.0,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kampala,3,SSP3–7.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Busoga,3,SSP3–7.0,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bugisu,3,SSP3–7.0,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bukedi,3,SSP3–7.0,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Teso,3,SSP3–7.0,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Sebei,3,SSP3–7.0,2020,2050,56161.80917091142,172759.02953201134,32.50875472214026
+Fig. 3,c,Cropland → managed forest,22,441,Acholi,3,SSP3–7.0,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Lango,3,SSP3–7.0,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Madi,3,SSP3–7.0,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,c,Cropland → managed forest,22,441,West Nile,3,SSP3–7.0,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Karamoja,3,SSP3–7.0,2020,2050,5633.33215577881,2772459.9042967707,0.2031889495335261
+Fig. 3,c,Cropland → managed forest,22,441,Ankole,3,SSP3–7.0,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kigezi,3,SSP3–7.0,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bunyoro,3,SSP3–7.0,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Tooro,3,SSP3–7.0,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Rwenzori,3,SSP3–7.0,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Buganda,4,SSP4–6.0,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kampala,4,SSP4–6.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Busoga,4,SSP4–6.0,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bugisu,4,SSP4–6.0,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bukedi,4,SSP4–6.0,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Teso,4,SSP4–6.0,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Sebei,4,SSP4–6.0,2020,2050,56161.80917091142,172759.02953201134,32.50875472214026
+Fig. 3,c,Cropland → managed forest,22,441,Acholi,4,SSP4–6.0,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Lango,4,SSP4–6.0,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Madi,4,SSP4–6.0,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,c,Cropland → managed forest,22,441,West Nile,4,SSP4–6.0,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Karamoja,4,SSP4–6.0,2020,2050,5633.33215577881,2772459.9042967707,0.2031889495335261
+Fig. 3,c,Cropland → managed forest,22,441,Ankole,4,SSP4–6.0,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kigezi,4,SSP4–6.0,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bunyoro,4,SSP4–6.0,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Tooro,4,SSP4–6.0,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Rwenzori,4,SSP4–6.0,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Buganda,5,SSP5–8.5,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kampala,5,SSP5–8.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Busoga,5,SSP5–8.5,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bugisu,5,SSP5–8.5,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bukedi,5,SSP5–8.5,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Teso,5,SSP5–8.5,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Sebei,5,SSP5–8.5,2020,2050,56161.80917091142,172759.02953201134,32.50875472214026
+Fig. 3,c,Cropland → managed forest,22,441,Acholi,5,SSP5–8.5,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Lango,5,SSP5–8.5,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Madi,5,SSP5–8.5,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,c,Cropland → managed forest,22,441,West Nile,5,SSP5–8.5,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Karamoja,5,SSP5–8.5,2020,2050,5633.33215577881,2772459.9042967707,0.2031889495335261
+Fig. 3,c,Cropland → managed forest,22,441,Ankole,5,SSP5–8.5,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Kigezi,5,SSP5–8.5,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Bunyoro,5,SSP5–8.5,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Tooro,5,SSP5–8.5,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,c,Cropland → managed forest,22,441,Rwenzori,5,SSP5–8.5,2020,2050,861.6349186972243,505718.78161961323,0.17037827148474796
+Fig. 3,d,Grass/shrubland → cropland,55,22,Buganda,1,SSP1–2.6,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kampala,1,SSP1–2.6,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Busoga,1,SSP1–2.6,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bugisu,1,SSP1–2.6,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bukedi,1,SSP1–2.6,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Teso,1,SSP1–2.6,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Sebei,1,SSP1–2.6,2020,2050,0.0,172759.02953201134,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Acholi,1,SSP1–2.6,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Lango,1,SSP1–2.6,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Madi,1,SSP1–2.6,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,West Nile,1,SSP1–2.6,2020,2050,0.0,1081830.9898834107,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Karamoja,1,SSP1–2.6,2020,2050,0.0,2772459.9042967707,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Ankole,1,SSP1–2.6,2020,2050,608.0642625760136,1587957.8521748858,0.038292216745123404
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kigezi,1,SSP1–2.6,2020,2050,34.46424931282524,506407.6178070326,0.006805634058600969
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bunyoro,1,SSP1–2.6,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Tooro,1,SSP1–2.6,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Rwenzori,1,SSP1–2.6,2020,2050,61.545307144295094,505718.78161961323,0.01216986779632552
+Fig. 3,d,Grass/shrubland → cropland,55,22,Buganda,2,SSP2–4.5,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kampala,2,SSP2–4.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Busoga,2,SSP2–4.5,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bugisu,2,SSP2–4.5,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bukedi,2,SSP2–4.5,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Teso,2,SSP2–4.5,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Sebei,2,SSP2–4.5,2020,2050,0.0,172759.02953201134,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Acholi,2,SSP2–4.5,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Lango,2,SSP2–4.5,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Madi,2,SSP2–4.5,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,West Nile,2,SSP2–4.5,2020,2050,245.96510079396964,1081830.9898834107,0.022736000640957547
+Fig. 3,d,Grass/shrubland → cropland,55,22,Karamoja,2,SSP2–4.5,2020,2050,0.0,2772459.9042967707,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Ankole,2,SSP2–4.5,2020,2050,978.5641470101474,1587957.8521748858,0.061624062985670205
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kigezi,2,SSP2–4.5,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bunyoro,2,SSP2–4.5,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Tooro,2,SSP2–4.5,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Rwenzori,2,SSP2–4.5,2020,2050,744.6975053390381,505718.78161961323,0.1472552597224237
+Fig. 3,d,Grass/shrubland → cropland,55,22,Buganda,3,SSP3–7.0,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kampala,3,SSP3–7.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Busoga,3,SSP3–7.0,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bugisu,3,SSP3–7.0,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bukedi,3,SSP3–7.0,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Teso,3,SSP3–7.0,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Sebei,3,SSP3–7.0,2020,2050,0.0,172759.02953201134,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Acholi,3,SSP3–7.0,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Lango,3,SSP3–7.0,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Madi,3,SSP3–7.0,2020,2050,49765.83000639967,434476.88140621583,11.454195179575256
+Fig. 3,d,Grass/shrubland → cropland,55,22,West Nile,3,SSP3–7.0,2020,2050,3424.0799672080384,1081830.9898834107,0.3165078463482593
+Fig. 3,d,Grass/shrubland → cropland,55,22,Karamoja,3,SSP3–7.0,2020,2050,580.6845574902624,2772459.9042967707,0.020944741404206237
+Fig. 3,d,Grass/shrubland → cropland,55,22,Ankole,3,SSP3–7.0,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kigezi,3,SSP3–7.0,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bunyoro,3,SSP3–7.0,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Tooro,3,SSP3–7.0,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Rwenzori,3,SSP3–7.0,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Buganda,4,SSP4–6.0,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kampala,4,SSP4–6.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Busoga,4,SSP4–6.0,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bugisu,4,SSP4–6.0,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bukedi,4,SSP4–6.0,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Teso,4,SSP4–6.0,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Sebei,4,SSP4–6.0,2020,2050,0.0,172759.02953201134,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Acholi,4,SSP4–6.0,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Lango,4,SSP4–6.0,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Madi,4,SSP4–6.0,2020,2050,51775.64616986164,434476.88140621583,11.916778172934315
+Fig. 3,d,Grass/shrubland → cropland,55,22,West Nile,4,SSP4–6.0,2020,2050,2651.3596185021124,1081830.9898834107,0.24508076060825826
+Fig. 3,d,Grass/shrubland → cropland,55,22,Karamoja,4,SSP4–6.0,2020,2050,435.5201575990978,2772459.9042967707,0.015708799139858676
+Fig. 3,d,Grass/shrubland → cropland,55,22,Ankole,4,SSP4–6.0,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kigezi,4,SSP4–6.0,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bunyoro,4,SSP4–6.0,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Tooro,4,SSP4–6.0,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Rwenzori,4,SSP4–6.0,2020,2050,0.0,505718.78161961323,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Buganda,5,SSP5–8.5,2020,2050,0.0,3946761.5780705507,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kampala,5,SSP5–8.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Busoga,5,SSP5–8.5,2020,2050,0.0,920118.6807477695,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bugisu,5,SSP5–8.5,2020,2050,0.0,247674.4036662952,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bukedi,5,SSP5–8.5,2020,2050,0.0,448113.54248218547,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Teso,5,SSP5–8.5,2020,2050,0.0,1170478.692593436,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Sebei,5,SSP5–8.5,2020,2050,0.0,172759.02953201134,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Acholi,5,SSP5–8.5,2020,2050,0.0,2846642.9415546264,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Lango,5,SSP5–8.5,2020,2050,0.0,1257434.3218447932,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Madi,5,SSP5–8.5,2020,2050,0.0,434476.88140621583,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,West Nile,5,SSP5–8.5,2020,2050,624.7610127030648,1081830.9898834107,0.05775033425233968
+Fig. 3,d,Grass/shrubland → cropland,55,22,Karamoja,5,SSP5–8.5,2020,2050,1940.142887217151,2772459.9042967707,0.06997911436736412
+Fig. 3,d,Grass/shrubland → cropland,55,22,Ankole,5,SSP5–8.5,2020,2050,0.0,1587957.8521748858,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Kigezi,5,SSP5–8.5,2020,2050,0.0,506407.6178070326,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Bunyoro,5,SSP5–8.5,2020,2050,0.0,1655062.8955904832,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Tooro,5,SSP5–8.5,2020,2050,0.0,822924.4319149113,0.0
+Fig. 3,d,Grass/shrubland → cropland,55,22,Rwenzori,5,SSP5–8.5,2020,2050,931.7899569446524,505718.78161961323,0.18425061334690893
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Buganda,1,SSP1–2.6,2020,2050,373037.17332735646,3946761.5780705507,9.45172810539325
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kampala,1,SSP1–2.6,2020,2050,0.0,17633.703078893588,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Busoga,1,SSP1–2.6,2020,2050,169001.2272192213,920118.6807477695,18.367329210387947
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bugisu,1,SSP1–2.6,2020,2050,5811.26850847995,247674.4036662952,2.3463339055051398
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bukedi,1,SSP1–2.6,2020,2050,7373.591435877037,448113.54248218547,1.6454739115968964
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Teso,1,SSP1–2.6,2020,2050,128467.44886388663,1170478.692593436,10.975633275240629
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Sebei,1,SSP1–2.6,2020,2050,1599.6259712051994,172759.02953201134,0.9259290096375524
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Acholi,1,SSP1–2.6,2020,2050,217546.4411116839,2846642.9415546264,7.642210336111774
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Lango,1,SSP1–2.6,2020,2050,30007.246624932675,1257434.3218447932,2.3863867960044844
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Madi,1,SSP1–2.6,2020,2050,2443.640589043171,434476.88140621583,0.562432822923547
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,West Nile,1,SSP1–2.6,2020,2050,60143.943738817885,1081830.9898834107,5.559458390566129
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Karamoja,1,SSP1–2.6,2020,2050,311830.7828581976,2772459.9042967707,11.247440670825242
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Ankole,1,SSP1–2.6,2020,2050,77601.51032837022,1587957.8521748858,4.886874687642766
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kigezi,1,SSP1–2.6,2020,2050,6474.743448681437,506407.6178070326,1.2785635960059052
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bunyoro,1,SSP1–2.6,2020,2050,0.0,1655062.8955904832,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Tooro,1,SSP1–2.6,2020,2050,0.0,822924.4319149113,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Rwenzori,1,SSP1–2.6,2020,2050,0.0,505718.78161961323,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Buganda,2,SSP2–4.5,2020,2050,647803.6177454209,3946761.5780705507,16.41354829602127
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kampala,2,SSP2–4.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Busoga,2,SSP2–4.5,2020,2050,166517.79512824133,920118.6807477695,18.097425757394067
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bugisu,2,SSP2–4.5,2020,2050,10463.163341986634,247674.4036662952,4.224563857670253
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bukedi,2,SSP2–4.5,2020,2050,4671.091842863113,448113.54248218547,1.042390242657933
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Teso,2,SSP2–4.5,2020,2050,113250.76602458037,1170478.692593436,9.675593989126794
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Sebei,2,SSP2–4.5,2020,2050,23648.394079772377,172759.02953201134,13.68865878896967
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Acholi,2,SSP2–4.5,2020,2050,299373.5518976336,2846642.9415546264,10.516722962597404
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Lango,2,SSP2–4.5,2020,2050,28379.008577526754,1257434.3218447932,2.2568978820215166
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Madi,2,SSP2–4.5,2020,2050,51283.40181947803,434476.88140621583,11.803482305777834
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,West Nile,2,SSP2–4.5,2020,2050,74529.84406889608,1081830.9898834107,6.889231753004985
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Karamoja,2,SSP2–4.5,2020,2050,78803.49547672083,2772459.9042967707,2.842367363170548
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Ankole,2,SSP2–4.5,2020,2050,91492.65014674774,1587957.8521748858,5.76165482109228
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kigezi,2,SSP2–4.5,2020,2050,2379.044082523811,506407.6178070326,0.4697883678816122
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bunyoro,2,SSP2–4.5,2020,2050,11442.92807153345,1655062.8955904832,0.6913893183165655
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Tooro,2,SSP2–4.5,2020,2050,12338.362567553579,822924.4319149113,1.499331176599377
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Rwenzori,2,SSP2–4.5,2020,2050,0.0,505718.78161961323,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Buganda,3,SSP3–7.0,2020,2050,702335.7453904398,3946761.5780705507,17.795241275602717
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kampala,3,SSP3–7.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Busoga,3,SSP3–7.0,2020,2050,177125.53650720115,920118.6807477695,19.250292403937863
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bugisu,3,SSP3–7.0,2020,2050,18424.959688337774,247674.4036662952,7.439186050554782
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bukedi,3,SSP3–7.0,2020,2050,8048.308993082254,448113.54248218547,1.796042348664839
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Teso,3,SSP3–7.0,2020,2050,155060.23693390161,1170478.692593436,13.247591597787551
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Sebei,3,SSP3–7.0,2020,2050,24643.882871598325,172759.02953201134,14.264888462476542
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Acholi,3,SSP3–7.0,2020,2050,452090.22016377613,2846642.9415546264,15.88152182924908
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Lango,3,SSP3–7.0,2020,2050,34025.54457668675,1257434.3218447932,2.7059500433205583
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Madi,3,SSP3–7.0,2020,2050,50180.659174452885,434476.88140621583,11.549673025648582
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,West Nile,3,SSP3–7.0,2020,2050,74836.30577834125,1081830.9898834107,6.917559810928173
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Karamoja,3,SSP3–7.0,2020,2050,115158.43274634556,2772459.9042967707,4.153655480025969
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Ankole,3,SSP3–7.0,2020,2050,89409.01409618967,1587957.8521748858,5.630440000264114
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kigezi,3,SSP3–7.0,2020,2050,6391.066942949486,506407.6178070326,1.262040048020133
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bunyoro,3,SSP3–7.0,2020,2050,14826.010999908727,1655062.8955904832,0.8957974370284697
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Tooro,3,SSP3–7.0,2020,2050,41322.29536303235,822924.4319149113,5.021396103999133
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Rwenzori,3,SSP3–7.0,2020,2050,30782.738617047507,505718.78161961323,6.086928098351977
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Buganda,4,SSP4–6.0,2020,2050,651578.1697285582,3946761.5780705507,16.50918498216187
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kampala,4,SSP4–6.0,2020,2050,0.0,17633.703078893588,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Busoga,4,SSP4–6.0,2020,2050,168358.67796868694,920118.6807477695,18.297495909099883
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bugisu,4,SSP4–6.0,2020,2050,10301.95303990175,247674.4036662952,4.159474248207786
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bukedi,4,SSP4–6.0,2020,2050,7436.366038048983,448113.54248218547,1.6594825491899996
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Teso,4,SSP4–6.0,2020,2050,126002.20264931036,1170478.692593436,10.76501464286604
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Sebei,4,SSP4–6.0,2020,2050,25245.56690442646,172759.02953201134,14.613167816938095
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Acholi,4,SSP4–6.0,2020,2050,301892.8968971965,2846642.9415546264,10.605225280987465
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Lango,4,SSP4–6.0,2020,2050,31800.202179988824,1257434.3218447932,2.5289752019281977
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Madi,4,SSP4–6.0,2020,2050,50651.37631251774,434476.88140621583,11.658014149931502
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,West Nile,4,SSP4–6.0,2020,2050,74244.82654444664,1081830.9898834107,6.862885907201459
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Karamoja,4,SSP4–6.0,2020,2050,279133.38385613216,2772459.9042967707,10.068076491332842
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Ankole,4,SSP4–6.0,2020,2050,392202.8588908437,1587957.8521748858,24.698568564252383
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kigezi,4,SSP4–6.0,2020,2050,10303.654916536143,506407.6178070326,2.034656382373451
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bunyoro,4,SSP4–6.0,2020,2050,11442.907183644787,1655062.8955904832,0.6913880562564516
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Tooro,4,SSP4–6.0,2020,2050,27097.882895599618,822924.4319149113,3.292876216172603
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Rwenzori,4,SSP4–6.0,2020,2050,1666.6436732936595,505718.78161961323,0.32955937842689415
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Buganda,5,SSP5–8.5,2020,2050,722011.9396958235,3946761.5780705507,18.293781507034755
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kampala,5,SSP5–8.5,2020,2050,0.0,17633.703078893588,0.0
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Busoga,5,SSP5–8.5,2020,2050,165435.9669829787,920118.6807477695,17.979850908855674
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bugisu,5,SSP5–8.5,2020,2050,10191.186279115658,247674.4036662952,4.114751515803297
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bukedi,5,SSP5–8.5,2020,2050,4940.636575462016,448113.54248218547,1.1025412327632182
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Teso,5,SSP5–8.5,2020,2050,113661.60946826443,1170478.692593436,9.710694452405946
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Sebei,5,SSP5–8.5,2020,2050,24039.717621573043,172759.02953201134,13.915172877906569
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Acholi,5,SSP5–8.5,2020,2050,299493.9745035335,2846642.9415546264,10.520953300169497
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Lango,5,SSP5–8.5,2020,2050,27792.133433019335,1257434.3218447932,2.210225452749313
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Madi,5,SSP5–8.5,2020,2050,100576.95298137779,434476.88140621583,23.14897691583801
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,West Nile,5,SSP5–8.5,2020,2050,78712.96106578427,1081830.9898834107,7.275901855452227
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Karamoja,5,SSP5–8.5,2020,2050,77043.17448422757,2772459.9042967707,2.7788742540451428
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Ankole,5,SSP5–8.5,2020,2050,245413.48581950352,1587957.8521748858,15.454659925852711
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Kigezi,5,SSP5–8.5,2020,2050,6301.735923210794,506407.6178070326,1.2443999066404408
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Bunyoro,5,SSP5–8.5,2020,2050,10950.88345982747,1655062.8955904832,0.6616596558960667
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Tooro,5,SSP5–8.5,2020,2050,26600.61348095993,822924.4319149113,3.2324491106748887
+Fig. S9,e,Other land → managed forest,"11,33,55,66",441,Rwenzori,5,SSP5–8.5,2020,2050,3717.334348754096,505718.78161961323,0.7350595793276599

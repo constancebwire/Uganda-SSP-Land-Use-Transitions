@@ -1,0 +1,28 @@
+{
+  "file": "ssp4_34_2030.tif",
+  "published_file_id": 41355645,
+  "original_bytes": 95529778,
+  "original_md5": "534caa3d5552e55a94beb640b1c66c36",
+  "original_sha256": "1427f442fdd1e6e79ab0d95076b4f08d867c6ecb1b0639ae916429e7008ae81c",
+  "regional_sha256": "868e439cf1a285b5a2add44f3bd5af1d6a7b7ea284c6d30a35f9d07f28b3da62",
+  "native_window_geotransform": [
+    3272492.1572117545,
+    1000.0,
+    0.0,
+    487184.6698770784,
+    0.0,
+    -1000.0
+  ],
+  "dimensions": [
+    646,
+    664
+  ],
+  "codes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

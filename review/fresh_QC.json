@@ -1,0 +1,22 @@
+{
+  "annual stocks": {
+    "n": 51786,
+    "max_error_ha": 1.2414529919624329e-06
+  },
+  "annual off-diagonal": {
+    "n": 309960,
+    "max_error_ha": 9.16188582777977e-08
+  },
+  "endpoints": {
+    "n": 22932,
+    "max_error_ha": 1.2367963790893555e-06
+  },
+  "cumulative": {
+    "n": 19656,
+    "max_error_ha": 2.558808773756027e-07
+  },
+  "diagnostics": {
+    "n": 3744,
+    "max_error_ha": 2.454034984111786e-07
+  }
+}

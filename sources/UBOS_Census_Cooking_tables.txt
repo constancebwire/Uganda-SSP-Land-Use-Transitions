@@ -1,0 +1,235 @@
+             Table 11.10: Percentage Distribution of Households by most used method of Waste Disposal
+                                                                                                Method of solid waste disposal
+
+
+
+
+151 | Page
+              Background characteristics                                       Improper                                           Proper                       Total
+                                                              Number                           %                      Number               %      Number               %
+              Sex of household head
+              Male headed                                      6,577,492                        92.3                    552,047            7.7    7,129,539            100
+              Female headed                                    3,225,994                        90.4                    343,380            9.6    3,569,374            100
+              Residence
+              Urban                                            3,557,499                        81.8                    789,196            18.2   4,346,695            100
+              Rural                                            6,245,987                        98.3                    106,231            1.7    6,352,218            100
+              Sub Regions
+              Kampala Capital City                              221,233                         41.8                    307,824            58.2    529,057             100
+              Buganda                                          2,530,845                        87.4                    363,931            12.6   2,894,776            100
+              Busoga                                            930,458                         96.4                     34,841            3.6     965,299             100
+              Bukedi                                            488,382                         97.0                     15,345            3.1     503,727             100
+              Bugisu                                            433,590                         97.2                     12,425            2.8     446,015             100
+              Sebei                                              79,378                         98.4                     1,301             1.6      80,679             100
+              Teso                                              483,647                         98.8                     5,973             1.2     489,620             100
+              Karamoja                                          311,471                         99.2                     2,516             0.8     313,987             100
+              Lango                                             566,817                         98.5                     8,742             1.5     575,559             100
+              Acholi                                            454,324                         97.5                     11,804            2.5     466,128             100
+              West Nile                                         635,361                         98.3                     11,000            1.7     646,361             100
+              Madi                                              107,569                         99.4                      693              0.6     108,262             100
+              Bunyoro                                           640,580                         96.6                     22,678            3.4     663,258             100
+              Tooro                                             486,941                         96.6                     17,094            3.4     504,035             100
+              Rwenzori                                          262,564                         96.4                     9,885             3.6     272,449             100
+              Ankole                                            786,558                         93.3                     56,225            6.7     842,783             100
+              Kigezi                                            383,768                         96.7                     13,150            3.3     396,918             100
+              National                                         9,803,486                        91.6                    895,427            8.4    10,698,913           100
+             *Proper includes local dump supervised and waste vendor
+             *Improper includes Garden, Burning, Pit, Local dump-unsupervised, river/sea/stream/pond, Bush, other
+
+
+
+
+                                                                                                                                                                             151 | Page
+Table 11.11: Percentage Distribution of Households by Main Source of Energy for Lighting and Cooking
+                                                                             Urban                         Rural                       National
+ Background characteristic
+                                                                  Number              %         Number              %          Number               %
+
+ Have electricity
+ Households with electricity                                     2,130,341           49          576,285           9.1        2,706,626           25.3
+ Main type of cooking fuel
+ Kerosene/paraffin                                                  35,233           0.9          48,387           0.8           83,620            0.8
+ Charcoal                                                        1,979,431         48.6          903,557        14.7          2,882,988           28.2
+ Wood                                                            1,678,953         41.2        4,914,957        80.0          6,593,910           64.5
+ Electricity                                                        98,488           2.4          79,241           1.3         177,729             1.7
+ Biogas                                                             83,390           2.1          23,749           0.4         107,139             1.1
+ Liquefied Petroleum Gas (LPG)                                      99,214           2.4          16,719           0.3         115,933             1.1
+         *
+ Other                                                             101,768           2.5         160,894           2.6         262,662             2.6
+
+ Households using clean and technology fuel for cooking            283,375           6.5         122,747           1.9         406,122             3.8
+ Main source of energy for Lighting
+ Electricity (grid and Min grid)                                 2,130,341         49.0          576,285           9.1        2,706,626           25.3
+ Solar                                                             897,271         20.6        2,109,461        33.3          3,006,732           28.1
+ Rechargeable flashlight, mobile torch or lantern                  219,514           5.1         619,265           9.7         838,779             7.8
+ Dry battery cells/Battery powered flashlight, torch or
+                                                                   267,150           6.1         971,357        15.3          1,238,507           11.6
+ lantern
+ Biogas lamp                                                        10,042           0.2          14,809           0.2           24,851            0.2
+ Liquefied Petroleum Gas (LPG) lamp                                 75,701           1.7         181,785           2.9         257,486             2.4
+ Gasoline lamp                                                      19,451           0.4          35,926           0.6           55,377            0.5
+ Kerosene/ paraffin lamp /tadooba                                  276,779           6.4         721,529        11.4           998,308             9.3
+ Candle                                                            226,717           5.2         438,777           6.9         665,494             6.2
+ Open fire                                                         104,004           2.4         448,865           7.1         552,869             5.2
+ Others                                                            119,725           2.8         234,159           3.7         353,884             3.3
+ Clean energy for lighting
+ Percentage using clean energy for lighting                      3,600,019         82.8        4,472,962        70.4          8,072,981           75.5
+ Total                                                           4,346,695         100         6,352,218           100      10,698,913            100
+Other includes Alcohol/ethanol, Gasoline/diesel, Coal/lignite, Agricultural or crop residue/ grass/ straw/ shrubs/ corncobs, Animal waste/dung,
+processed biomass pellets, Garbage/plastic and Sawdusst
+
+
+
+
+                                                                                                                                152152 | Page
+                                                                                                                                    | Page
+             Table 11.12: Distribution of Households by Main Cooking Stove
+                                          Solar
+                                                                          Liquefied   Manufactured
+                                         cooker                                                        Traditional
+                                                                         petroleum        solid fuel                                            Three stone
+              Background               (thermal    Electric   Biogas                                    solid fuel    Liquid fuel   Moveable
+
+
+
+
+153 | Page
+                                                                        gas (LPG)/            stove                                              stove/open    Other   Total
+              Characteristics        energy, not     stove     stove                                        stove          stove      firepan
+                                                                       cooking gas     (Modern low                                                      fire
+                                           solar                                                           (Sigiri)
+                                                                              stove      emission)
+                                        panels)
+              Sex of Household
+              Head
+              Male                          0.88      0.86      0.97          1.07             1.05          24.54          0.71         2.22         61.32     6.38    100
+              Female                        0.86      0.87       1.2          1.25               1.1         29.35          0.67         2.36         56.01     6.33    100
+              Residence
+              Urban                         0.73      1.69      2.05          2.43             1.18          44.84          0.76         2.33         37.76     6.23    100
+              Rural                         0.97      0.32      0.39          0.27             0.99          13.81          0.65         2.23         73.93     6.45    100
+              Sub Region
+              Kampala Capital City          0.68      6.67      6.17          9.72             1.76          64.05          0.88         1.82          3.39     4.86    100
+              Buganda                       0.91      1.18      1.64          1.57             0.99          42.26          0.69         2.31         40.94     7.51    100
+              Busoga                        1.21      0.68      0.53          0.44             0.81          23.25          1.01         2.06         62.67     7.34    100
+              Bukedi                        0.79       0.3      0.54          0.36             0.62          13.07          0.38         2.12         76.32     5.51    100
+              Bugisu                        0.99      0.48       0.7          0.46             0.94          17.07          0.72         2.52         70.39     5.71    100
+              Sebei                         1.45      0.24      0.38          0.48             1.44          10.04          1.21         2.42         77.58     4.77    100
+              Teso                          0.31      0.11      0.24            0.3            0.55          11.46          0.31         1.54         80.52     4.66    100
+              Karamoja                      0.22      0.16      0.27            0.2            0.49            9.9          0.67         1.49         83.19     3.42    100
+              Lango                         0.64       0.2      0.39          0.28             2.66          15.22           0.8         2.37         72.61     4.84    100
+              Acholi                        0.56      0.23      0.47          0.36             1.13          22.64          0.58         3.29         64.46     6.27    100
+              West Nile                     0.47      0.19       0.4          0.23             0.78          15.36          0.25         2.25         75.63     4.44    100
+              Madi                          0.34      0.16      0.75          0.38             4.26          38.86          4.52         2.54          39.5     8.68    100
+              Bunyoro                       1.21      0.44      0.48            0.3            0.62          18.14          0.46         2.84         67.96     7.55    100
+              Tooro                          1.2      0.39      0.52          0.33             0.73          13.96          0.47         2.26         72.98     7.17    100
+              Rwenzori                      0.81      0.37      0.43          0.23             2.84           27.2          0.56         2.77         57.26     7.53    100
+              Ankole                        1.22      0.46       0.6          0.81             0.79          19.31          0.68         2.17         67.52     6.45    100
+              Kigezi                        1.05      0.27      0.44          0.47             0.82          12.29          0.98         1.98         76.39     5.32    100
+              National                      0.87      0.86      1.05          1.13             1.07          26.18          0.69         2.27         59.51     6.36    100
+
+
+
+
+                                                                                                                                                                               153 | Page
+Table 11.13: Distribution of Households by Type of Kitchen
+                                                   In the main      Outside the
+                                  In the main           house:     main house:      Outside the
+                                   house: No          separate    in a separate     main house:    Makeshift
+ Background characteristics    separate room              room            room          in open      kitchen          Total
+
+ Sex of household head
+ Male headed                               8.0             5.6             43.2             29.5       13.7            100
+ Female headed                             9.1             6.1             40.4             32.0       12.4            100
+ Residence
+ Urban                                   11.5              8.1             35.0             34.4       11.0            100
+ Rural                                     6.2             4.2             47.2             27.6       14.8            100
+ sub Regions
+ Kampala Capital City                    22.5             13.5             17.0             38.7         8.3           100
+ Buganda                                   9.6             7.8             36.7             32.8       13.1            100
+ Busoga                                    6.8             4.4             44.3             29.2       15.4            100
+ Bukedi                                    5.0             3.4             55.1             21.6       14.9            100
+ Bugisu                                    6.6             7.9             47.8             24.4       13.3            100
+ Sebei                                   12.7              7.9             57.7             13.6         8.1           100
+ Teso                                      4.1             2.8             53.1             19.1       20.9            100
+ Karamoja                                11.3              2.4             12.6             58.5       15.2            100
+ Lango                                     4.3             3.8             53.5             24.7       13.8            100
+ Acholi                                  25.5              9.1             34.3             19.2       11.9            100
+ West Nile                                 3.6             3.2             43.7             37.1       12.4            100
+ Madi                                      4.3             3.8             41.0             38.4       12.5            100
+ Bunyoro                                   4.7             3.6             37.9             38.5       15.4            100
+ Tooro                                     4.0             4.0             51.8             27.8       12.5            100
+ Rwenzori                                  4.8             5.2             44.9             34.7       10.4            100
+ Ankole                                    7.4             4.4             52.4             25.1       10.6            100
+ Kigezi                                    3.6             3.5             58.6             22.8       11.6            100
+ National                                  8.4             5.8             42.3             30.4       13.3            100
+
+
+
+Table 11.14: Distribution of Households by Main source of Fuel for Cooking
+ Background                                           Urban                               Rural                    National
+ characteristic
+                                       Number              %             Number              %        Number             %
+ Main type of cooking fuel
+ Kerosene/paraffin                      35,233            0.9             48,387            0.8        83,620           0.8
+ Charcoal unprocessed                1,979,431          48.6             903,557           14.7     2,882,988          28.2
+ Wood                                1,678,953          41.2           4,914,957           80.0     6,593,910          64.5
+ Electricity                            98,488            2.4             79,241            1.3       177,729           1.7
+ Biogas                                 83,390            2.1             23,749            0.4       107,139           1.1
+ Liquidfied petroleum gas               99,214            2.4             16,719            0.3       115,933           1.1
+ Other                                 101,768            2.5            160,894            2.6       262,662           2.6
+
+ Total                               4,076,477           100           6,147,504           100     10,223,981          100
+
+The total number of households is taken for only households that reported to be cooking
+
+
+
+
+                                                                                                                  154 | Page
+                                                                                                               154 | Page
+GOVERNMENT PROGRAMMES, SUBSISTENCE ECONOMY
+AND HOUSEHOLD WELFARE                                                                                 12
+        •
+                                         Key Findings
+              Households in Money economy: There were 7.2 million households in the money
+                                                                                                       5
+              economy, accounting for 66.9 percent, whereas 3.5 million households (33.1%) were in
+              subsistence economy.
+
+        •     Households that benefited from Parish Development Model funds (PDM): Of the
+              3,543,400 households in subsistence economy, 832,746 households (23.5%) reported to
+              have benefited from the Parish Development Model in last 12 months prior to the Census.
+
+        •     Ownership of clothing and shoes: Sixty-nine percent of the households reported all
+              members in a household having at least one pair of shoes and at least two sets of clothing.
+
+        •     Ownership of land: Seventeen percent of the population own land. Thirty percent of the
+              population aged 18 and above own land. More than half (58%) of adults (18 years and
+              above) who own land have a title deed or legal documentation registered in their name .
+
+
+
+
+E
+      ffective governance and social development are critical for improving the well-being of citizens.
+      The Government of Uganda has implemented development programmes aimed at addressing the
+      social and economic wellbeing of Ugandans.
+
+12.1 Households that Benefitted from Parish Development Model
+
+
+The Parish Development Model (PDM) is the last mile strategy for service delivery by Government of
+Uganda for improving incomes and welfare of all Ugandans at the household level (MoLG, 2017). The
+Parish Development Model (PDM): Is a community development approach focused on empowering
+local communities in rural areas to identify and address their specific needs through participatory
+decision-making processes and collaboration with various stakeholders. The model aims to enhance
+the overall well-being and quality of life in rural areas by addressing social, economic, environmental,
+and cultural aspects of development in an integrated manner.
+
+Households were asked whether they had benefited from the Parish Development Model programme
+  t e ast   mo t s r or to the Census.
+
+
+
+
+ 155 | Page                                                                                                 155 | Page
+
